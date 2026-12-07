@@ -5,11 +5,11 @@
       "title": "Things that can go WRONG in the Cambridge English exams: B2 First, C1 Advanced, C2 Proficiency exam",
       "channel": "To The Point English with Ben. ",
       "channelId": "UCzxHbqh9Pxk9sV4W66jIbjA",
-      "duration": 792,
+      "duration": 793,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_B2.json",
         "videoIds-English_C2.json"
@@ -22,10 +22,23 @@
       "duration": 431,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_C2.json"
+      ]
+    },
+    "_esoNnEflzM": {
+      "title": "Trái Tim Em Cũng Biết Đau | Bảo Anh | Official Music Video",
+      "channel": "POPS MUSIC",
+      "channelId": "UCUgXK2UjZ8G_EM438aYkGrw",
+      "duration": 451,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-VPop.json"
       ]
     },
     "_GpTRkrdmNo": {
@@ -35,8 +48,8 @@
       "duration": 184,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_C1.json"
       ]
@@ -48,10 +61,36 @@
       "duration": 331,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-SpaceExploration.json"
+      ]
+    },
+    "-3KQi4Lu0uE": {
+      "title": "SGA is BACK! Canada roll past Puerto Rico at the #FIBAWC Americas Qualifiers 🇨🇦",
+      "channel": "FIBA Basketball",
+      "channelId": "UCtInrnU3QbWqFGsdKT1GZtg",
+      "duration": 648,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-SportsRecaps.json"
+      ]
+    },
+    "-7RuGXiE410": {
+      "title": "How to Use PowerToys FancyZones for a Desktop Setup That Instantly Feels “Too Good”",
+      "channel": "ASAP Guides",
+      "channelId": "UCrSr-IdorUyhEEJReus9TGQ",
+      "duration": 273,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-WindowsTips.json"
       ]
     },
     "-Jne1SsSA2g": {
@@ -61,12 +100,52 @@
       "duration": 47,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_B1.json",
         "videoIds-English_B2.json",
         "videoIds-EnglishListening.json"
+      ]
+    },
+    "-LmqhV825Dw": {
+      "title": "Amazing Vietnamese Street Food Compilation! You CAN'T Stop Drooling with Street Foods in Hanoi",
+      "channel": "Street Food Daily",
+      "channelId": "UCMfjpS-77BjsCABRNwtjMdg",
+      "duration": 10485,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-VietnamStreetFood.json"
+      ]
+    },
+    "-nnWBhKZeg0": {
+      "title": "Yêu Là \"Tha Thu\" | Only C | Em Chưa 18 OST | Official Music Video",
+      "channel": "YEAH1 MUSIC",
+      "channelId": "UCI2OiZs5aVcyBUBVsgovzng",
+      "duration": 338,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-VPop.json",
+        "videoIds-NhacTre.json"
+      ]
+    },
+    "-Oyv3Qg4a8k": {
+      "title": "Why Can I See the Moon During the Day?",
+      "channel": "SciShow Kids",
+      "channelId": "UCRFIPG2u1DxKLNuE3y2SjHA",
+      "duration": 232,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-KidsSpace.json"
       ]
     },
     "-tQ5uzQzD98": {
@@ -76,26 +155,78 @@
       "duration": 41,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_C2.json"
+      ]
+    },
+    "-Ylm-iVgTvY": {
+      "title": "Vietnam 🇻🇳 |Travel Vlog : What to eat in Hue | Vietnam | Bánh Bèo |Bánh Xèo",
+      "channel": "Invie Vlog",
+      "channelId": "UCFJPdjOE_AoSYwTDtwHxQeA",
+      "duration": 204,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-VietnamStreetFood.json"
+      ]
+    },
+    "0b3GcLE4Vlg": {
+      "title": "What Is the Sun?",
+      "channel": "SciShow Kids",
+      "channelId": "UCRFIPG2u1DxKLNuE3y2SjHA",
+      "duration": 306,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-KidsSpace.json"
+      ]
+    },
+    "0ckaAzCM488": {
+      "title": "Windows 11 File Explorer: 15 Tricks in 3 MINUTES!",
+      "channel": "Anson Explores Windows",
+      "channelId": "UCSKT5ZHkmg22hJXDs0hTc8g",
+      "duration": 185,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-WindowsTips.json"
       ]
     },
     "0KH_jyn1sz8": {
       "title": "English Conversation for Beginners | Slow Listening & Speaking Practice (A1-A2)",
       "channel": "Better English for You",
       "channelId": "UCAOjLnmbC_011n9CZaaZDwg",
-      "duration": 2054,
+      "duration": 2055,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_A1.json",
         "videoIds-English_A2.json",
         "videoIds-EnglishListening.json",
         "videoIds-EnglishSpeaking.json"
+      ]
+    },
+    "0YX1SjxvSYE": {
+      "title": "Breakfast in Saigon | Bánh Mì and a Little Market Detour",
+      "channel": "Closer to Vietnam",
+      "channelId": "UCxYcXGMgg1LyA1YmSSnXjqQ",
+      "duration": 125,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-VietnamStreetFood.json"
       ]
     },
     "1q--DNhu0gU": {
@@ -105,8 +236,8 @@
       "duration": 1603,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_A1.json",
         "videoIds-English_A2.json",
@@ -116,6 +247,19 @@
         "videoIds-EnglishListening.json"
       ]
     },
+    "1vx8iUvfyCY": {
+      "title": "Guided Meditation for Detachment From Over-Thinking (Anxiety / OCD / Depression)",
+      "channel": "Michael Sealey",
+      "channelId": "UC9GoqHypa-SDrGPMyeBkjKw",
+      "duration": 2536,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Meditation.json"
+      ]
+    },
     "2jSeJroJTiA": {
       "title": "Fast Food Vocabulary - Slow and Easy English For Beginners",
       "channel": "English Listening for Beginners ",
@@ -123,8 +267,8 @@
       "duration": 1090,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_A1.json",
         "videoIds-English_A2.json",
@@ -132,17 +276,71 @@
         "videoIds-EnglishPodcasts.json"
       ]
     },
+    "2OEL4P1Rz04": {
+      "title": "The Hidden Valley: Ambient Relaxing Music for Stress Relief, Sleep & Meditation",
+      "channel": "Soothing Relaxation",
+      "channelId": "UCjzHeG1KWoonmf9d5KBvSiw",
+      "duration": 10868,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Meditation.json"
+      ]
+    },
+    "2sIC1sh-yc0": {
+      "title": "MIN - ĐỪNG YÊU NỮA, EM MỆT RỒI | OFFICIAL MUSIC VIDEO",
+      "channel": "MIN OFFICIAL",
+      "channelId": "UCLFOZcEUPlwdc02FHkOpqkA",
+      "duration": 296,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-VPop.json",
+        "videoIds-NhacTre.json"
+      ]
+    },
     "3-zyaJURgro": {
-      "title": "Mixed Grammar Quiz - 15 Grammar Questions with Answers",
+      "title": "Mixed Grammar Quiz - 15 Grammar Questions with Answers ",
       "channel": "English Prep Academy",
       "channelId": "UC34mKGZLnfCCwgCcHpPrZlw",
       "duration": 275,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_B1.json"
+      ]
+    },
+    "30KI5SuECuc": {
+      "title": "Âm Thầm Bên Em | OFFICIAL MUSIC VIDEO | Sơn Tùng M-TP",
+      "channel": "Sơn Tùng M-TP Official",
+      "channelId": "UClyA28-01x4z60eWQ2kiNbA",
+      "duration": 850,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-VPop.json"
+      ]
+    },
+    "32sYGCOYJUM": {
+      "title": "CHẠY NGAY ĐI | RUN NOW | SƠN TÙNG M-TP | Official Music Video",
+      "channel": "Sơn Tùng M-TP Official",
+      "channelId": "UClyA28-01x4z60eWQ2kiNbA",
+      "duration": 274,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-VPop.json",
+        "videoIds-NhacTre.json"
       ]
     },
     "38LTg41qELY": {
@@ -152,8 +350,8 @@
       "duration": 903,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_C1.json"
       ]
@@ -165,22 +363,35 @@
       "duration": 295,
       "embeddable": false,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_B2.json",
         "videoIds-English_C1.json"
+      ]
+    },
+    "3o9etQktCpI": {
+      "title": "Relaxing Wind Down Body Scan: Switching Off for Deep Sleep with Sleep by Headspace",
+      "channel": "Headspace",
+      "channelId": "UC3JhfsgFPLSLNEROQCdj-GQ",
+      "duration": 85,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Meditation.json"
       ]
     },
     "3PTAwhxbcU0": {
       "title": "GRE Vocabulary with Images | #1 @ChenabGKAcademy",
       "channel": "Chenab GK Academy ",
       "channelId": "UCRydEZNnz9tqbqiRojnv9uw",
-      "duration": 60,
+      "duration": 61,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_C2.json"
       ]
@@ -192,8 +403,8 @@
       "duration": 38,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_C2.json"
       ]
@@ -202,11 +413,11 @@
       "title": "LanguageCert International ESOL Exploring B2 (Communicator) Reading",
       "channel": "LANGUAGECERT",
       "channelId": "UCwAWm9M41jR0kEtFU22v7qw",
-      "duration": 321,
+      "duration": 322,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_C2.json"
       ]
@@ -215,16 +426,29 @@
       "title": "English Listening Practice: Daily Life Easy Conversations for Beginners | English Learning Podcast",
       "channel": "English in Comfort",
       "channelId": "UCZkK8tFfoedlr4LcNN2UxpA",
-      "duration": 1251,
+      "duration": 1252,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_A1.json",
         "videoIds-EnglishListening.json",
         "videoIds-EnglishSpeaking.json",
         "videoIds-EnglishPodcasts.json"
+      ]
+    },
+    "4QXkqyBGF78": {
+      "title": "🔴What do Vietnamese eat for breakfast? Breakfast Series Across Vietnam: SAIGON",
+      "channel": "Vietnam Street Food TV",
+      "channelId": "UCx7h8atYLf4BO7J4Tm2n5aQ",
+      "duration": 15625,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-VietnamStreetFood.json"
       ]
     },
     "4ubhsKNXg-o": {
@@ -234,8 +458,8 @@
       "duration": 52,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_C2.json"
       ]
@@ -247,8 +471,8 @@
       "duration": 4436,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_C1.json"
       ]
@@ -257,11 +481,11 @@
       "title": "What happened this month at European Space Agency (April 2026)",
       "channel": "European Space Agency, ESA",
       "channelId": "UCIBaDdAbGlFDeS33shmlD0A",
-      "duration": 194,
+      "duration": 195,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-SpaceExploration.json"
       ]
@@ -270,11 +494,11 @@
       "title": "Talk About What Do You Like to Do in English | A1 Conversation for Beginners | English Podcast",
       "channel": "Mr. English Channel",
       "channelId": "UCgnORmgQrecRE4gmTolU5Sw",
-      "duration": 846,
+      "duration": 847,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_A1.json"
       ]
@@ -286,8 +510,8 @@
       "duration": 7453,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_A1.json",
         "videoIds-English_A2.json",
@@ -300,37 +524,64 @@
       "title": "Mission Overview: NASA's Perseverance Mars Rover",
       "channel": "NASA Jet Propulsion Laboratory",
       "channelId": "UCryGec9PdUCLjpJW2mgCuLw",
-      "duration": 178,
+      "duration": 179,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-SpaceExploration.json"
+      ]
+    },
+    "69o0P7s8GHE": {
+      "title": "Sleep Talk Down Guided Meditation: Fall Asleep Faster with Sleep Music & Spoken Word Hypnosis",
+      "channel": "Jason Stephenson - Guided Sleep Meditation ",
+      "channelId": "UCqPYhcdFgrlUXiGmPRAej1w",
+      "duration": 3736,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Meditation.json"
       ]
     },
     "6iZidSuXCsI": {
       "title": "01 - Grammar Test  C1 Advanced- #Exercise English Grammar C1 Advanced #testgrammar",
       "channel": "Study English Everyday",
       "channelId": "UCGKKYTzL-yQnj9kRW0ct3cA",
-      "duration": 141,
+      "duration": 142,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_C1.json"
+      ]
+    },
+    "6t-MjBazs3o": {
+      "title": "SƠN TÙNG M-TP | CÓ CHẮC YÊU LÀ ĐÂY | OFFICIAL MUSIC VIDEO",
+      "channel": "Sơn Tùng M-TP Official",
+      "channelId": "UClyA28-01x4z60eWQ2kiNbA",
+      "duration": 216,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-VPop.json",
+        "videoIds-NhacTre.json"
       ]
     },
     "7M-7kLbACxk": {
       "title": "At the Bakery | B1 - B2 Level Dialogue",
       "channel": "TipTop English Lessons",
       "channelId": "UCWfiWCahD9vOt5KIO2k95jw",
-      "duration": 25,
+      "duration": 26,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_B1.json",
         "videoIds-English_B2.json",
@@ -341,28 +592,96 @@
       "title": "Artemis II: Mission Overview",
       "channel": "NASA",
       "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
-      "duration": 60,
+      "duration": 61,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-SpaceExploration.json"
+      ]
+    },
+    "8makBUgQs2Y": {
+      "title": "20 Useful Keyboard Shortcuts You Need to Know! (Windows) 2026",
+      "channel": "Brett In Tech",
+      "channelId": "UCaSM4GqhbaVmRT7fmmFmR1w",
+      "duration": 542,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-WindowsTips.json"
       ]
     },
     "8ncYZQ_ROZ8": {
       "title": "B1 Listening Test - Part 3 | English Listening Test",
       "channel": "English Learning Hub",
       "channelId": "UC0NktWfk1s18fYGl-bL-j0Q",
-      "duration": 880,
+      "duration": 881,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_B1.json",
         "videoIds-English_B2.json",
         "videoIds-EnglishListening.json"
+      ]
+    },
+    "8Sl8m5-Tutk": {
+      "title": "Journey Into Space 🪐 | Spaced Out FULL Compilation | Nat Geo Kids Compilation | Nat Geo Kids",
+      "channel": "Nat Geo Kids",
+      "channelId": "UCXVCgDuD_QCkI7gTKU7-tpg",
+      "duration": 865,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-KidsSpace.json"
+      ]
+    },
+    "8sYK7lm3UKg": {
+      "title": "OM Chanting @417 Hz | Removes All Negative Blocks",
+      "channel": "Meditative Mind",
+      "channelId": "UCM0YvsRfYfsniGAhjvYFOSA",
+      "duration": 10829,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Meditation.json"
+      ]
+    },
+    "8WVXk0Gz66E": {
+      "title": "10 Hours of Relaxing Music - Calm Piano & Guitar, Sleep Music, Study Music",
+      "channel": "Soothing Relaxation",
+      "channelId": "UCjzHeG1KWoonmf9d5KBvSiw",
+      "duration": 36108,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-StudyMusic.json",
+        "videoIds-RelaxingPiano.json",
+        "videoIds-SleepMusic.json",
+        "videoIds-Meditation.json"
+      ]
+    },
+    "94TqYRh3eEU": {
+      "title": "HIGHLIGHTS | Brentford 1-1 Man City | City held by a late equaliser at Brentford",
+      "channel": "Man City",
+      "channelId": "UCkzCjdRMrW2vXLx8mvPVLdQ",
+      "duration": 138,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-SportsRecaps.json"
       ]
     },
     "AANadu8Z9JY": {
@@ -372,8 +691,8 @@
       "duration": 1061,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-EnglishListening.json"
       ]
@@ -385,8 +704,8 @@
       "duration": 3170,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_B1.json",
         "videoIds-English_B2.json",
@@ -401,24 +720,134 @@
       "duration": 179,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_A2.json"
+      ]
+    },
+    "b9x5n_uHxMM": {
+      "title": "Where Did the Moon Come From?",
+      "channel": "SciShow Kids",
+      "channelId": "UCRFIPG2u1DxKLNuE3y2SjHA",
+      "duration": 230,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-KidsSpace.json"
+      ]
+    },
+    "Bhg-Gw953b0": {
+      "title": "Jack | Hoa Hải Đường | Official Music Video",
+      "channel": "J97",
+      "channelId": "UChUJa1JyBc7Lc4orkiNKKQg",
+      "duration": 253,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-VPop.json",
+        "videoIds-AcousticViet.json",
+        "videoIds-RapViet.json",
+        "videoIds-NhacTre.json"
+      ]
+    },
+    "bkbm3BmrQ0o": {
+      "title": "BANH BEO Piled With Shrimp Floss for 25K in Da Nang, Then 35K Bun Bo Hue | Vietnamese Street Food",
+      "channel": "Munchfolk",
+      "channelId": "UC3005yFStlSLmLnS_5MLkrQ",
+      "duration": 6811,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-VietnamStreetFood.json"
+      ]
+    },
+    "bP9gMpl1gyQ": {
+      "title": "Relaxing Sleep Music + Insomnia - Stress Relief, Relaxing Music, Deep Sleeping Music",
+      "channel": "The Soul of Wind",
+      "channelId": "UCUZNK80DemBN3kyxusDLwrA",
+      "duration": 11131,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-StudyMusic.json",
+        "videoIds-RelaxingPiano.json",
+        "videoIds-SleepMusic.json",
+        "videoIds-Meditation.json"
+      ]
+    },
+    "bUfmASlmUrY": {
+      "title": "15 Minute FULL BODY Mobility Routine FOR SENIORS & BEGINNERS (Follow Along)",
+      "channel": "Breathe & Flow With June Ellis",
+      "channelId": "UCELcQvboxjS5sqnjDGN9ihg",
+      "duration": 1091,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-MobilityStretching.json"
       ]
     },
     "Bw9IaIuUWDM": {
       "title": "Job Interview English Practice | One Conversation in 3 Ways (A2 Level)",
       "channel": "English Phrases Hub",
       "channelId": "UCRFYaYjC5tBgWTpYjmMFfZQ",
-      "duration": 1077,
+      "duration": 1078,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_A2.json",
         "videoIds-English_B1.json"
+      ]
+    },
+    "CbTaDOuSePk": {
+      "title": "Apollo 11 - The First Moon Walk | Things You Wanna Know | Nat Geo Kids",
+      "channel": "Nat Geo Kids",
+      "channelId": "UCXVCgDuD_QCkI7gTKU7-tpg",
+      "duration": 166,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-KidsSpace.json"
+      ]
+    },
+    "COO2S7lPBzA": {
+      "title": "10 Minute Total Body Stretch! [Daily Flexibility Routine for Beginners]",
+      "channel": "Tone and Tighten",
+      "channelId": "UCJASBOyF4Fkd26SIwRhLuZw",
+      "duration": 649,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-MobilityStretching.json"
+      ]
+    },
+    "cUmpJ2zwfVU": {
+      "title": "SUÝT NỮA THÌ | OFFICIAL OST | CHUYẾN ĐI CỦA THANH XUÂN | ANDIEZ x BITI'S HUNTER | LYRIC VIDEO",
+      "channel": "Andiez Official",
+      "channelId": "UC1FBkKvvTRfKLHAfK2dJstA",
+      "duration": 286,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-VPop.json"
       ]
     },
     "cz4-UxEirOY": {
@@ -428,8 +857,8 @@
       "duration": 2779,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_A1.json",
         "videoIds-English_A2.json",
@@ -442,11 +871,11 @@
       "title": "Test Your English | B1 Level Reading Practice",
       "channel": "English With Alex - Emma",
       "channelId": "UC9PGIBMVorGdsv3LnGvvXpQ",
-      "duration": 32,
+      "duration": 33,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_B1.json",
         "videoIds-English_C2.json"
@@ -459,8 +888,8 @@
       "duration": 644,
       "embeddable": false,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-VietnameseHomeCooking.json"
       ]
@@ -472,8 +901,8 @@
       "duration": 45,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_B2.json",
         "videoIds-EnglishListening.json"
@@ -483,11 +912,11 @@
       "title": "English Reading Practice | B2 Level #englishlearning",
       "channel": "Vocabulary in a Minute",
       "channelId": "UCd5zrtKHJqSjt6U2blIdc4A",
-      "duration": 10,
+      "duration": 11,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_B2.json"
       ]
@@ -499,8 +928,8 @@
       "duration": 20,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_A1.json",
         "videoIds-English_A2.json",
@@ -512,15 +941,73 @@
         "videoIds-IELTS.json"
       ]
     },
+    "DWYwmTdXpqw": {
+      "title": "CUỘC SỐNG EM ỔN KHÔNG | ANH TÚ | OFFICIAL MUSIC VIDEO",
+      "channel": "Anh Tú Official",
+      "channelId": "UC880HMJNGxiZQk029rcWWJQ",
+      "duration": 348,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-VPop.json"
+      ]
+    },
+    "Dx5qFachd3A": {
+      "title": "Relaxing Jazz Piano Radio - Slow Jazz Music - 24/7 Live Stream - Music For Work & Study",
+      "channel": "Cafe Music BGM channel",
+      "channelId": "UCJhjE7wbdYAae1G25m0tHAA",
+      "duration": null,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-LofiFocus.json",
+        "videoIds-DeepFocus.json",
+        "videoIds-StudyMusic.json",
+        "videoIds-RelaxingPiano.json",
+        "videoIds-SleepMusic.json",
+        "videoIds-Meditation.json"
+      ]
+    },
+    "dzbc60Wfsi0": {
+      "title": "20 Min Beginner Mobility WOD by HASfit - Shoulder, Hip, Ankle, Thoracic Spine, & Wrist ROM",
+      "channel": "HASfit",
+      "channelId": "UCXIJ2-RSIGn53HA-x9RDevA",
+      "duration": 1343,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-MobilityStretching.json"
+      ]
+    },
+    "DZDYZ9nRHfU": {
+      "title": "Đức Phúc - Hết Thương Cạn Nhớ (Official Music Video)",
+      "channel": "ĐỨC PHÚC OFFICIAL",
+      "channelId": "UCVIIa6OL-FautUqhHjAoz_A",
+      "duration": 382,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-VPop.json",
+        "videoIds-NhacTre.json"
+      ]
+    },
     "DZQeDkMOVS4": {
       "title": "My Friend and I Stayed in a Hotel… It Was a Mixed Dorm | Slow Travel Listening Practice (A2 Level)",
       "channel": "Daily English with Mia",
       "channelId": "UCca_qlgudIy2ebLqzro3-XQ",
-      "duration": 2613,
+      "duration": 2614,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_A2.json",
         "videoIds-EnglishListening.json",
@@ -534,8 +1021,8 @@
       "duration": 1094,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_A2.json"
       ]
@@ -547,13 +1034,39 @@
       "duration": 3572,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_A1.json",
         "videoIds-English_A2.json",
         "videoIds-EnglishListening.json",
         "videoIds-EnglishPodcasts.json"
+      ]
+    },
+    "EV-91JV4Fws": {
+      "title": "Túy Âm - Xesi x Masew x Nhatnguyen",
+      "channel": "Masew",
+      "channelId": "UCpm6kKrf5OdNRZ9hMgk3gsA",
+      "duration": 202,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-VPop.json"
+      ]
+    },
+    "eWLVBP3VrO4": {
+      "title": "432 Hz - Deep Healing Music for The Body & Soul - DNA Repair, Relaxation Music, Meditation Music",
+      "channel": "Meditation and Healing",
+      "channelId": "UCM7XCXnxtYJkkMN0zf0tsSw",
+      "duration": 21842,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Meditation.json"
       ]
     },
     "Ey_UJU6qvcM": {
@@ -563,25 +1076,52 @@
       "duration": 1830,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_B1.json",
         "videoIds-English_B2.json",
         "videoIds-English_C1.json"
       ]
     },
+    "F-LKf1jRPqs": {
+      "title": "Top 10 Plays | 03 June 2026 | FIBA Basketball World Cup 2027 Qualifiers",
+      "channel": "FIBA Basketball",
+      "channelId": "UCtInrnU3QbWqFGsdKT1GZtg",
+      "duration": 180,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-SportsRecaps.json"
+      ]
+    },
     "F9sKOYb3gsE": {
       "title": "Slow English: Emma's Relaxing Morning Routine (A2 Level)",
       "channel": "Vietnam Travel English",
       "channelId": "UCNCy0DmhUq2XfBvJpOwa9CQ",
-      "duration": 132,
+      "duration": 133,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_A2.json"
+      ]
+    },
+    "FaRrq7cYu84": {
+      "title": "30 Minute Deep Sleep Music: Calming Music, Relaxing Music, Soothing Music, Calming Music, ☯426B",
+      "channel": "Yellow Brick Cinema - Relaxing Music",
+      "channelId": "UCwobzUc3z-0PrFpoRxNszXQ",
+      "duration": 1802,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-SleepMusic.json",
+        "videoIds-Meditation.json"
       ]
     },
     "fdSYuSpQjnk": {
@@ -591,10 +1131,37 @@
       "duration": 42,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_C2.json"
+      ]
+    },
+    "fG1oNm2tCro": {
+      "title": "MORNING MOTIVATIONAL VIDEO - Sandeep Maheshwari | DAILY MORNING AFFIRMATIONS Hindi",
+      "channel": "Sandeep Maheshwari",
+      "channelId": "UCBqFKDipsnzvJdt6UT0lMIg",
+      "duration": 326,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Meditation.json",
+        "videoIds-MorningEnergy.json"
+      ]
+    },
+    "fH_nrF9gahE": {
+      "title": "Microsoft PowerToys Command Palette Tutorial – Find Apps Faster in Windows 11",
+      "channel": "Full Course Online",
+      "channelId": "UC254t8y0-WgUsDjdUf4MBSA",
+      "duration": 155,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-WindowsTips.json"
       ]
     },
     "flKhpegOWyc": {
@@ -604,8 +1171,8 @@
       "duration": 876,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_B1.json"
       ]
@@ -614,15 +1181,54 @@
       "title": "English in Daily Life - Talk About Your Day in English | A1 Beginner Speaking Practice",
       "channel": "Mr. English Channel",
       "channelId": "UCgnORmgQrecRE4gmTolU5Sw",
-      "duration": 1165,
+      "duration": 1166,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_A1.json",
         "videoIds-EnglishListening.json",
         "videoIds-EnglishPodcasts.json"
+      ]
+    },
+    "FVHs_Cckeio": {
+      "title": "All the Athletics Medallists from Day 8! | #Dakar2026 Highlights",
+      "channel": "Olympic Games",
+      "channelId": "UCTl3QQTvqHFjurroKxexy2Q",
+      "duration": 284,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-SportsRecaps.json"
+      ]
+    },
+    "fvWvC2EVQhw": {
+      "title": "O Gái 21 năm bán bánh bèo, các loại bánh Huế ở chợ Hoàng Hoa Thám",
+      "channel": "Sài Gòn Dấu Yêu",
+      "channelId": "UCG04ZTq6kxSq5cqopW-jaNA",
+      "duration": 948,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-VietnamStreetFood.json"
+      ]
+    },
+    "fw0BAE8Uq0M": {
+      "title": "How to Use FancyZones in PowerToys | Organize Windows Like a Pro in Windows 11!",
+      "channel": "Full Course Online",
+      "channelId": "UC254t8y0-WgUsDjdUf4MBSA",
+      "duration": 101,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-WindowsTips.json"
       ]
     },
     "FyTnJa23DNM": {
@@ -632,10 +1238,37 @@
       "duration": 212,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-SpaceExploration.json"
+      ]
+    },
+    "g_tea8ZNk5A": {
+      "title": "15 Min. Full Body Stretch | Daily Routine for Flexibility, Mobility & Relaxation | DAY 7",
+      "channel": "Mady Morrison",
+      "channelId": "UCHJBoCDxaCTRrwCHXEBA-BA",
+      "duration": 993,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-MobilityStretching.json"
+      ]
+    },
+    "g20t_K9dlhU": {
+      "title": "Người Lạ Ơi ! Official MV | Châu Đăng Khoa x Karik x Orange",
+      "channel": "Superbrothers",
+      "channelId": "UCaHtBzN8AY5dJJXUi5yi30w",
+      "duration": 289,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-VPop.json",
+        "videoIds-RapViet.json"
       ]
     },
     "G3PGrR1h0MI": {
@@ -645,8 +1278,8 @@
       "duration": 441,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_C2.json"
       ]
@@ -658,8 +1291,8 @@
       "duration": 723,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_B1.json",
         "videoIds-English_B2.json"
@@ -669,11 +1302,11 @@
       "title": "How Good Is Your English Listening? Take This Test!",
       "channel": "POC English",
       "channelId": "UC9CohF5QlJr3md4h9iTLzOg",
-      "duration": 1046,
+      "duration": 1047,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_B2.json",
         "videoIds-EnglishListening.json"
@@ -683,25 +1316,90 @@
       "title": "B2 Listening Test - Part 6 | English Listening Test",
       "channel": "English Learning Hub",
       "channelId": "UC0NktWfk1s18fYGl-bL-j0Q",
-      "duration": 918,
+      "duration": 919,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_B2.json",
         "videoIds-EnglishListening.json"
+      ]
+    },
+    "GgQFO8dL5XQ": {
+      "title": "Da LAB - Thanh Xuân (Official Music Video)",
+      "channel": "DaLABVEVO",
+      "channelId": "UCUsJkpqVbyRExEX76mXfg0A",
+      "duration": 241,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-VPop.json"
+      ]
+    },
+    "GS6lpBFoaK0": {
+      "title": "GABRIEL SCORES EQUALISER IN NORTH LONDON DERBY | HIGHLIGHTS | Tottenham vs Arsenal (1-1) | PL",
+      "channel": "Arsenal",
+      "channelId": "UCpryVRk_VDudG8SHXgWcG0w",
+      "duration": 120,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-SportsRecaps.json"
+      ]
+    },
+    "GxJeDToxbMU": {
+      "title": "Desktop Shortcuts in Windows 11",
+      "channel": "Giovanni Gesugrande",
+      "channelId": "UCkUP-K0xgl7isge_kG51m9Q",
+      "duration": 332,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-WindowsTips.json"
+      ]
+    },
+    "h73rjQmh6tM": {
+      "title": "How to bulk rename multiple files in a folder (Windows 11)",
+      "channel": "The Training Lady",
+      "channelId": "UC494HBnsee3ZY-9ZDdYiV8A",
+      "duration": 407,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-WindowsTips.json"
+      ]
+    },
+    "HErBHFK4jEk": {
+      "title": "Beyond Pho: The Real Hanoi Street Food You Need To Eat",
+      "channel": "Hanoi City Tours",
+      "channelId": "UC0L-3iHrcEL6EaMEEm-I39g",
+      "duration": 341,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-VietnamStreetFood.json"
       ]
     },
     "HIhRMJYnkOk": {
       "title": "C1 English Grammar test – Are you confident your English skills are at C1 level?",
       "channel": "Lingportal Online School of English",
       "channelId": "UCS80_2U_N73C2TwnwXu6HFg",
-      "duration": 360,
+      "duration": 361,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_C1.json"
       ]
@@ -710,11 +1408,11 @@
       "title": "Learn German Fast: German A2 Story 🧺| At the Market with Subtitles",
       "channel": "Daily Deutsch",
       "channelId": "UCWF_7a-r8JUUEFR5MzAFTvg",
-      "duration": 788,
+      "duration": 789,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_A2.json"
       ]
@@ -726,21 +1424,37 @@
       "duration": 1110,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-VietnameseHomeCooking.json"
+      ]
+    },
+    "I3OJUwILelU": {
+      "title": "Relaxing music Relieves stress, Anxiety and Depression 🌿 Heals the Mind, body and Soul - Deep Sleep",
+      "channel": "Relaxing Calming Music",
+      "channelId": "UCVSaNtZoJMlx8SxLxsNa1lw",
+      "duration": 5467,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-RelaxingPiano.json",
+        "videoIds-SleepMusic.json",
+        "videoIds-Meditation.json",
+        "videoIds-MorningEnergy.json"
       ]
     },
     "I6QfesuqZuM": {
       "title": "B2 First (FCE) Listening Practice Test 2024 - Part 1 #b2firstlisteningtests #learningenglish #fce",
       "channel": "English Exams",
       "channelId": "UCDT_Js5Y3ofrM82km08z0yw",
-      "duration": 45,
+      "duration": 46,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_B2.json",
         "videoIds-English_C1.json"
@@ -753,8 +1467,8 @@
       "duration": 213,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-SpaceExploration.json"
       ]
@@ -766,21 +1480,34 @@
       "duration": 1113,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_A1.json"
+      ]
+    },
+    "inpok4MKVLM": {
+      "title": "5-Minute Meditation You Can Do Anywhere | Goodful",
+      "channel": "Goodful",
+      "channelId": "UCEMArgthHuEtX-04qL_8puQ",
+      "duration": 317,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Meditation.json"
       ]
     },
     "isqm_gAZ8r0": {
       "title": "BEGINNER Listening Test [A2] - Daily Routine (slow Hungarian)",
       "channel": "Hungarian by Heart",
       "channelId": "UCprH3w8hVn0aaAE6wGlXzUw",
-      "duration": 622,
+      "duration": 623,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_A2.json"
       ]
@@ -792,8 +1519,8 @@
       "duration": 160,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-VietnameseHomeCooking.json"
       ]
@@ -802,26 +1529,67 @@
       "title": "Learn German B1 in 25 Minutes Step by Step (Complete Crash Course)",
       "channel": "Max Yoko",
       "channelId": "UCc6RN6wpBR3AF0rBwsB5G7g",
-      "duration": 1500,
+      "duration": 1501,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_B1.json"
       ]
     },
+    "J65GxJ2v9Wg": {
+      "title": "Indian Background Flute Music: Instrumental Meditation Music | Yoga Music | Spa Music for Relaxation",
+      "channel": "Nu Meditation Music",
+      "channelId": "UCYy9EGb3fvmUSgMVfJ7KXJw",
+      "duration": 10904,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Meditation.json"
+      ]
+    },
+    "JAhdeizXpaQ": {
+      "title": "Hoàng Thuỳ Linh - Để Mị Nói Cho Mà Nghe (Let Mi tell) | Official Music Video",
+      "channel": "Hoàng Thùy Linh",
+      "channelId": "UCMLVQcgkkFsTR7o8_sMt7lQ",
+      "duration": 282,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-VPop.json",
+        "videoIds-NhacTre.json",
+        "videoIds-KaraokeVietNew.json"
+      ]
+    },
     "JdUF7OHPkgo": {
       "title": "Test di italiano B1 | Hai un livello intermedio in italiano?",
-      "channel": "Learn Italian with Vaporetto Italiano ",
+      "channel": "Impara l’italiano con Vaporetto Italiano",
       "channelId": "UCkIJwkoTFKjIglDDWQQbUog",
       "duration": 1156,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_B1.json"
+      ]
+    },
+    "jeNwE4VXqgs": {
+      "title": "Stretches for the Inflexible! Beginner Flexibility Routine",
+      "channel": "Anna McNulty",
+      "channelId": "UCPIavfNa4DTfHXDBaFOHuKA",
+      "duration": 951,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-MobilityStretching.json"
       ]
     },
     "jEQE6F3jt28": {
@@ -831,23 +1599,62 @@
       "duration": 953,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_B1.json",
         "videoIds-English_C1.json",
         "videoIds-English_C2.json"
       ]
     },
+    "JG3u2VkyLUE": {
+      "title": "Chị gái bán gánh bánh bèo hiền khô, nhiều lần bị lừa thấy mà thương - Vi Na TV",
+      "channel": "Vi Na TV",
+      "channelId": "UCO7z2KP1s11qgC8kSbNcEdw",
+      "duration": 988,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-VietnamStreetFood.json"
+      ]
+    },
+    "jhD8GFwy734": {
+      "title": "What Do Astronauts Do?",
+      "channel": "SciShow Kids",
+      "channelId": "UCRFIPG2u1DxKLNuE3y2SjHA",
+      "duration": 282,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-KidsSpace.json"
+      ]
+    },
+    "joq-IUFNkrw": {
+      "title": "Explore the Solar System: The Rocky Planets",
+      "channel": "SciShow Kids",
+      "channelId": "UCRFIPG2u1DxKLNuE3y2SjHA",
+      "duration": 255,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-KidsSpace.json"
+      ]
+    },
     "jqISaQo4ltU": {
       "title": "Bí Quyết nấu CANH CHUA cá ngon gia truyền nhà Cô Ba | Sweet and sour Fish Soup recipes",
       "channel": "Cô Ba Bình Dương",
       "channelId": "UC-c0PPbJKW-KUliEZPosVvg",
-      "duration": 606,
+      "duration": 607,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-VietnameseHomeCooking.json"
       ]
@@ -856,13 +1663,52 @@
       "title": "55 Advanced English Grammar Test Questions (With Answers & Explanations)",
       "channel": "JForrest English",
       "channelId": "UCLNBasuHKOILIwewAetJO6g",
-      "duration": 5331,
+      "duration": 5332,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_C1.json"
+      ]
+    },
+    "JWz0Gwd2Ppo": {
+      "title": "The ULTIMATE Vietnamese FOOD TOUR in Hanoi! (Trying Egg Coffee, Bun Cha, & MORE!)",
+      "channel": "Adventures of A+K",
+      "channelId": "UCU2XpPnwebf9VwOuddBb9NQ",
+      "duration": 1148,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-VietnamStreetFood.json"
+      ]
+    },
+    "Jyy0ra2WcQQ": {
+      "title": "Guided Meditation - Blissful Deep Relaxation",
+      "channel": "The Honest Guys - Meditations - Relaxation",
+      "channelId": "UC4jWo5kiyOCt4PnvF4jbaLg",
+      "duration": 1116,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Meditation.json"
+      ]
+    },
+    "K6dqHEoj-AU": {
+      "title": "Let's Make the Solar System | Arts and Crafts! | SciShow Kids!",
+      "channel": "SciShow Kids",
+      "channelId": "UCRFIPG2u1DxKLNuE3y2SjHA",
+      "duration": 279,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-KidsSpace.json"
       ]
     },
     "Ke6XX8FHOHM": {
@@ -872,10 +1718,23 @@
       "duration": 465,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-SpaceExploration.json"
+      ]
+    },
+    "KhTCatAKVpk": {
+      "title": "JustaTee - Đã Lỡ Yêu Em Nhiều (Official MV)",
+      "channel": "JustaTeeMusic",
+      "channelId": "UC_Eqg-tBPUUvA0heBZfdu6Q",
+      "duration": 267,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-VPop.json"
       ]
     },
     "kUrfDe7ALNE": {
@@ -885,14 +1744,27 @@
       "duration": 3365,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_A1.json",
         "videoIds-English_A2.json",
         "videoIds-EnglishListening.json",
         "videoIds-EnglishSpeaking.json",
         "videoIds-EnglishPodcasts.json"
+      ]
+    },
+    "L_xrDAtykMI": {
+      "title": "15 Minute Beginner Stretch Flexibility Routine! (FOLLOW ALONG)",
+      "channel": "Tom Merrick",
+      "channelId": "UCU0DZhN-8KFLYO6beSaYljg",
+      "duration": 900,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-MobilityStretching.json"
       ]
     },
     "l117R-nnDrM": {
@@ -902,36 +1774,115 @@
       "duration": 256,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-VietnameseHomeCooking.json"
+      ]
+    },
+    "LCyo565N_5w": {
+      "title": "Buông Đôi Tay Nhau Ra | OFFICIAL MUSIC VIDEO | Sơn Tùng M-TP",
+      "channel": "Sơn Tùng M-TP Official",
+      "channelId": "UClyA28-01x4z60eWQ2kiNbA",
+      "duration": 290,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-VPop.json"
+      ]
+    },
+    "ld-vmpbngDE": {
+      "title": "FancyZones in 5 Minutes (Beginner's Guide) | PowerToys Window Manager",
+      "channel": "James Montemagno",
+      "channelId": "UCENTmbKaTphpWV2R2evVz2A",
+      "duration": 367,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-WindowsTips.json"
+      ]
+    },
+    "LFASWuckB1c": {
+      "title": "(No Ads) Relaxing Music For Deep Sleep • Anxiety Relief, Melatonin Release • Stop Overthinking",
+      "channel": "Inner Healing Sleep",
+      "channelId": "UCXC4tEd0zMnQiWWGF5P9dzA",
+      "duration": 42897,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-SleepMusic.json",
+        "videoIds-Meditation.json"
+      ]
+    },
+    "lFVHP0fYrqM": {
+      "title": "Iran 🇮🇷 v Philippines 🇵🇭 | Extended Highlights | FIBA Basketball World Cup 2027 Asian Qualifiers",
+      "channel": "FIBA Basketball",
+      "channelId": "UCtInrnU3QbWqFGsdKT1GZtg",
+      "duration": 731,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-SportsRecaps.json"
       ]
     },
     "LtOxyg61UMg": {
       "title": "Test Your English Level | B1 Level #quiz #test",
       "channel": "Master English Fast",
       "channelId": "UCt4YeLhxQfPPYMaqZS3wTfg",
-      "duration": 25,
+      "duration": 26,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_B1.json"
       ]
     },
-    "lX_IQaPh30I": {
-      "title": "Nấu thịt kho tàu kho trứng, biết mẹo này nấu xong thấy ngon khác hẳn luôn",
-      "channel": "SUC KHOE TAM SINH",
-      "channelId": "UCcIfP3ugD4zFIpXub8x8HTQ",
-      "duration": 715,
+    "Lw9jMYpvA2E": {
+      "title": "How to Rename Multiple Files at Once in Windows 11 (Bulk Rename)",
+      "channel": "Tech Culture",
+      "channelId": "UCQz4C-XSVWvtg7bM-IpEBFQ",
+      "duration": 45,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-WindowsTips.json"
+      ]
+    },
+    "lX_IQaPh30I": {
+      "title": "Nấu thịt kho tàu kho trứng, biết mẹo này nấu xong thấy ngon khác hẳn luôn",
+      "channel": "SỨC KHỎE TÂM SINH",
+      "channelId": "UCcIfP3ugD4zFIpXub8x8HTQ",
+      "duration": 716,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-VietnameseHomeCooking.json"
+      ]
+    },
+    "m7_bXW78Mr0": {
+      "title": "How to Use Snap Layouts in Windows 11",
+      "channel": "Vince Cooper (PinPointVince)",
+      "channelId": "UC6mH3QF4VhUBrSIs6-E7vdA",
+      "duration": 63,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-WindowsTips.json"
       ]
     },
     "mo0-uqoaUwc": {
@@ -941,8 +1892,8 @@
       "duration": 1367,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_A1.json",
         "videoIds-English_A2.json",
@@ -960,8 +1911,8 @@
       "duration": 626,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_A2.json",
         "videoIds-English_B1.json"
@@ -974,8 +1925,8 @@
       "duration": 5,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_A1.json",
         "videoIds-English_B1.json",
@@ -987,14 +1938,40 @@
       "title": "30 Important Phrasal Verbs you must to know (A2–B1 Level) | Slow English",
       "channel": "English Phrases Hub",
       "channelId": "UCRFYaYjC5tBgWTpYjmMFfZQ",
-      "duration": 3975,
+      "duration": 3976,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_A2.json",
         "videoIds-English_B1.json"
+      ]
+    },
+    "ncZ1jczlv14": {
+      "title": "10 Min. Daily Mobility for Desk Workers (Undo Hours of Sitting)",
+      "channel": "mobility by julia reppel",
+      "channelId": "UCjnHdA1-dtgx4xVA9QjIz7g",
+      "duration": 806,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-MobilityStretching.json"
+      ]
+    },
+    "niAp_GxfDVI": {
+      "title": "All the Best Moments of the Olympic Winter Games 🥇❄️ | #MilanoCortina2026",
+      "channel": "Olympic Games",
+      "channelId": "UCTl3QQTvqHFjurroKxexy2Q",
+      "duration": 419,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-SportsRecaps.json"
       ]
     },
     "nnYdc4jt4Ik": {
@@ -1004,8 +1981,8 @@
       "duration": 49,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_C2.json"
       ]
@@ -1014,11 +1991,11 @@
       "title": "🇻🇳 Canh Chua Cá – Vietnamese Sour Fish Soup (No Pineapple Version) 🍲 ဗီယက်နမ်ရိုးရာငါးဟင်းချို",
       "channel": "Shine Cooking Show",
       "channelId": "UCvyYHmpO6ZrK4q_AQG_U-qA",
-      "duration": 388,
+      "duration": 389,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-VietnameseHomeCooking.json"
       ]
@@ -1027,11 +2004,11 @@
       "title": "B1,B2 English Listening Practice | Everyday English Speaking Fluency Practice | English Podcast",
       "channel": "English In Minutes",
       "channelId": "UCBU_pGgj5VUEN2mP5eGjz4g",
-      "duration": 5404,
+      "duration": 5405,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_A1.json",
         "videoIds-English_B1.json",
@@ -1049,10 +2026,36 @@
       "duration": 189,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-VietnameseHomeCooking.json"
+      ]
+    },
+    "ovUtlbbKb_4": {
+      "title": "30 Minute Beginner Mobility Workout | Coached Workout | Follow Along",
+      "channel": "Move With Mike (formerly EDR Fitness)",
+      "channelId": "UCuJ9CneBKD2tZjYGk7KrwPg",
+      "duration": 1850,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-MobilityStretching.json"
+      ]
+    },
+    "oY-LJNJ5PM0": {
+      "title": "Stretches for desk workers",
+      "channel": "Turf Athletic Club",
+      "channelId": "UC5C7nrCUCjk5o17_foFyWgw",
+      "duration": 76,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-MobilityStretching.json"
       ]
     },
     "P4boyXQuUIw": {
@@ -1062,8 +2065,8 @@
       "duration": 680,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-SpaceExploration.json"
       ]
@@ -1072,11 +2075,11 @@
       "title": "A1 Listening Test - Part 8 | English Listening Test",
       "channel": "English Learning Hub",
       "channelId": "UC0NktWfk1s18fYGl-bL-j0Q",
-      "duration": 917,
+      "duration": 918,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_A1.json",
         "videoIds-EnglishListening.json"
@@ -1089,10 +2092,90 @@
       "duration": 60,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-VietnameseHomeCooking.json"
+      ]
+    },
+    "PThQT1eMEog": {
+      "title": "Reiki Music: emotional & physical healing music, Healing reiki music, healing meditation music 33011",
+      "channel": "Nu Meditation Music",
+      "channelId": "UCYy9EGb3fvmUSgMVfJ7KXJw",
+      "duration": 4270,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Meditation.json"
+      ]
+    },
+    "q1Y_iPji5AM": {
+      "title": "The Planets | Nat Geo Kids Solar System Playlist",
+      "channel": "Nat Geo Kids",
+      "channelId": "UCXVCgDuD_QCkI7gTKU7-tpg",
+      "duration": 61,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-KidsSpace.json"
+      ]
+    },
+    "QAGGntBUYFM": {
+      "title": "Journey to Mars! | SciShow Kids Compilation",
+      "channel": "SciShow Kids",
+      "channelId": "UCRFIPG2u1DxKLNuE3y2SjHA",
+      "duration": 1312,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-KidsSpace.json"
+      ]
+    },
+    "qGRU3sRbaYw": {
+      "title": "Chúng Ta Không Thuộc Về Nhau | Official Music Video | Sơn Tùng M-TP",
+      "channel": "Sơn Tùng M-TP Official",
+      "channelId": "UClyA28-01x4z60eWQ2kiNbA",
+      "duration": 243,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-VPop.json",
+        "videoIds-RapViet.json",
+        "videoIds-NhacTre.json"
+      ]
+    },
+    "qk5xuWNFUvY": {
+      "title": "Relaxing Sleeping Music | Soothing Meditation Music | Stress Relieving & Calming Music 💎",
+      "channel": "Mindful Kids",
+      "channelId": "UCwHO92Tu97JWHzl3RmadNug",
+      "duration": 11393,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Meditation.json"
+      ]
+    },
+    "qkPgUgkQE4Y": {
+      "title": "ĐẾ VƯƠNG - ĐÌNH DŨNG | OFFICIAL MUSIC VIDEO",
+      "channel": "Đình Dũng Official",
+      "channelId": "UC97K8n_8YTcLVfjfXHOkc0w",
+      "duration": 272,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-VPop.json"
       ]
     },
     "qL6A9ID1qJ4": {
@@ -1102,8 +2185,8 @@
       "duration": 1041,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_B2.json",
         "videoIds-EnglishListening.json"
@@ -1113,14 +2196,31 @@
       "title": "English Conversation at the Airport (A1–A2) | Speak English Easily ✈️",
       "channel": "Gulf English",
       "channelId": "UC_QhsPDqEFvb0145F1kySZQ",
-      "duration": 368,
+      "duration": 369,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_A1.json",
         "videoIds-English_A2.json"
+      ]
+    },
+    "rA7m3iKpuko": {
+      "title": "Deep Sleep Music ★︎ FALL ASLEEP IMMEDIATELY ★︎ Melatonin Release",
+      "channel": "Nu Meditation Music",
+      "channelId": "UCYy9EGb3fvmUSgMVfJ7KXJw",
+      "duration": 40271,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-BabySleepSongs.json",
+        "videoIds-DeepFocus.json",
+        "videoIds-RelaxingPiano.json",
+        "videoIds-SleepMusic.json",
+        "videoIds-Meditation.json"
       ]
     },
     "reKgQh0E9kg": {
@@ -1130,14 +2230,27 @@
       "duration": 769,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_A1.json",
         "videoIds-English_A2.json",
         "videoIds-EnglishListening.json",
         "videoIds-EnglishSpeaking.json",
         "videoIds-EnglishPodcasts.json"
+      ]
+    },
+    "REL4y5a_xF8": {
+      "title": "30 Min FLEXIBILITY + STRETCHING + MOBILITY ROUTINE | Full Body | Beginner Friendly, YOGA Inspired",
+      "channel": "Eleni Fit",
+      "channelId": "UC6TSBn2RAx036n04GaN6McA",
+      "duration": 1828,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-MobilityStretching.json"
       ]
     },
     "RhHQoyxVAdE": {
@@ -1147,21 +2260,100 @@
       "duration": 58,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-SpaceExploration.json"
+      ]
+    },
+    "rSpw6TLjUPM": {
+      "title": "How to Rename Files and Folders within File Explorer in Windows 11: A Windows 11 Training Tutorial",
+      "channel": "TeachUComp",
+      "channelId": "UCfSBAXs9vB_bOS3pqLD6BCQ",
+      "duration": 118,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-WindowsTips.json"
+      ]
+    },
+    "rUCFWkz5QFc": {
+      "title": "BRGY. GINEBRA vs TNT | FULL GAME HIGHLIGHTS | PBA SEASON 50 GOVERNORS' CUP SEMIS G1 | DEC 4, 2026",
+      "channel": "One Sports",
+      "channelId": "UCXDG9ue-emCN8Ad3h7lERqQ",
+      "duration": 909,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-SportsRecaps.json"
+      ]
+    },
+    "SeC22-94PMw": {
+      "title": "Explore the Solar System: The Gas Giants",
+      "channel": "SciShow Kids",
+      "channelId": "UCRFIPG2u1DxKLNuE3y2SjHA",
+      "duration": 251,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-KidsSpace.json"
+      ]
+    },
+    "Sg-ucNFd_0s": {
+      "title": "Rose Petals: Beautiful, Romantic & Relaxing Piano Music by Peder B. Helland",
+      "channel": "Soothing Relaxation",
+      "channelId": "UCjzHeG1KWoonmf9d5KBvSiw",
+      "duration": 11206,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-RelaxingPiano.json",
+        "videoIds-Meditation.json"
+      ]
+    },
+    "sinhZ1l54K8": {
+      "title": "Thêm Bao Nhiêu Lâu - Đạt G || OFFICIAL MV",
+      "channel": "DatG Music",
+      "channelId": "UC2OzDIKOESoKIdR1VtwCAAQ",
+      "duration": 312,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-VPop.json"
+      ]
+    },
+    "SItFPrgEITM": {
+      "title": "Ngắm Hoa Lệ Rơi - Châu Khải Phong | Official Lyric Video",
+      "channel": "Châu Khải Phong",
+      "channelId": "UCoISHZnrIOn4SunyqjrRt4w",
+      "duration": 308,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-VPop.json"
       ]
     },
     "SlNCATe0Ahs": {
       "title": "Thịt Kho Tàu Miền Bắc Ăn Rồi Khó Quên. Cách Nấu Đơn Giản Không Cần Nước Dừa by MonngonHoGuom",
       "channel": "Món Ngon Hồ Gươm",
       "channelId": "UCwUM_bgZgS8S1X3PTg6akYA",
-      "duration": 588,
+      "duration": 589,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-VietnameseHomeCooking.json"
       ]
@@ -1173,22 +2365,114 @@
       "duration": 959,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_B1.json",
         "videoIds-EnglishListening.json"
+      ]
+    },
+    "tFrNl2ujKls": {
+      "title": "A Look at Stars | Nat Geo Kids Solar System Playlist",
+      "channel": "Nat Geo Kids",
+      "channelId": "UCXVCgDuD_QCkI7gTKU7-tpg",
+      "duration": 58,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-KidsSpace.json"
+      ]
+    },
+    "TFSYNWPYujQ": {
+      "title": "15 Minute FULL BODY Mobility Routine for Athletes (Follow Along)",
+      "channel": "Soheil Var",
+      "channelId": "UCvy09ntP_gAIwtwjyAvv8Xg",
+      "duration": 919,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-MobilityStretching.json"
+      ]
+    },
+    "TN2w9kdSZwE": {
+      "title": "10 min Beginner Yoga for HIPS and SHOULDERS - Increase flexibility and reduce pain!",
+      "channel": "Yoga with Joelle",
+      "channelId": "UC2q2gdDmMZZiEuD20tsqdDg",
+      "duration": 633,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-MobilityStretching.json"
+      ]
+    },
+    "tnH3k9sj3TQ": {
+      "title": "Bulk Rename Files in Windows 2027 | Genius Hack to Rename Multiple Files in a Folder in Seconds",
+      "channel": "NEXA TECH",
+      "channelId": "UCwV1ZpVzDMLUBSOB6cVmsVw",
+      "duration": 110,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-WindowsTips.json"
+      ]
+    },
+    "U6Ay9v7gK9w": {
+      "title": "Fall Asleep In MINUTES! Sleep Talk-Down Guided Meditation Hypnosis for Sleeping",
+      "channel": "Jason Stephenson - Guided Sleep Meditation ",
+      "channelId": "UCqPYhcdFgrlUXiGmPRAej1w",
+      "duration": 10801,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Meditation.json"
+      ]
+    },
+    "UA3rj-xqeVg": {
+      "title": "Chelsea 3-0 Liverpool | HIGHLIGHTS - Extended | Premier League 2026/27",
+      "channel": "Chelsea Football Club",
+      "channelId": "UCU2PacFf99vhb3hNiYDmxww",
+      "duration": 608,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-SportsRecaps.json"
+      ]
+    },
+    "UCXao7aTDQM": {
+      "title": "Hà Anh Tuấn - Tháng Tư Là Lời Nói Dối Của Em (Official MV)",
+      "channel": "Hà Anh Tuấn",
+      "channelId": "UCV7qWy2FoFZ4v4p1x_R-n3Q",
+      "duration": 371,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-VPop.json",
+        "videoIds-NhacTre.json"
       ]
     },
     "UEayzBngIaw": {
       "title": "Small Talk in English – Level A2 | Speak Naturally in Real-Life Conversations | English Podcast",
       "channel": "Mr. English Channel",
       "channelId": "UCgnORmgQrecRE4gmTolU5Sw",
-      "duration": 974,
+      "duration": 975,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_A2.json",
         "videoIds-EnglishPodcasts.json"
@@ -1198,11 +2482,11 @@
       "title": "ESA preview 2026",
       "channel": "European Space Agency, ESA",
       "channelId": "UCIBaDdAbGlFDeS33shmlD0A",
-      "duration": 383,
+      "duration": 384,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-SpaceExploration.json"
       ]
@@ -1211,11 +2495,11 @@
       "title": "Science Overview – NASA Perseverance Mars Rover",
       "channel": "NASA Jet Propulsion Laboratory",
       "channelId": "UCryGec9PdUCLjpJW2mgCuLw",
-      "duration": 3563,
+      "duration": 3564,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-SpaceExploration.json"
       ]
@@ -1224,24 +2508,107 @@
       "title": "English Vocabulary about Social Issues: 20 words you need to know",
       "channel": "Your Favorite English Teacher | Amy Joy",
       "channelId": "UCB1VUJxQGhMU9jnPxpEycgA",
-      "duration": 905,
+      "duration": 906,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_C2.json"
+      ]
+    },
+    "UXrXLUKQiG8": {
+      "title": "15 Hidden Windows Features You Didn't Know! | Windows 11 Tips & Tricks",
+      "channel": "Pagepilot by Quantum",
+      "channelId": "UCFEUXjb3c84GsFGxg2Q8t3g",
+      "duration": 341,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-WindowsTips.json"
+      ]
+    },
+    "V5vNa2SFK9I": {
+      "title": "Hanoi Street Food Tour: 9 Must-Try Vietnamese Dishes",
+      "channel": "Food Vietnamese",
+      "channelId": "UCp2HYcKUPpL-3evlBaVTvMA",
+      "duration": 576,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-VietnamStreetFood.json"
+      ]
+    },
+    "Veziy5HKVQ8": {
+      "title": "Om Meditation Music | Relaxing Music | Deep Sleep Music | Peaceful Music | Stress Relief Music",
+      "channel": "Nova Relaxing Music",
+      "channelId": "UCc8Bs8UVtHxtVnAbZ0i9VVA",
+      "duration": 7199,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-SleepMusic.json",
+        "videoIds-Meditation.json",
+        "videoIds-MorningEnergy.json"
+      ]
+    },
+    "vHxJdlSnALs": {
+      "title": "Records broken in the pool! | RECAP | Day 2 | Swimming | Glasgow 2026",
+      "channel": "Commonwealth Games | Glasgow 2026",
+      "channelId": "UCnXzsPKqv0C_olob_lE149g",
+      "duration": 1251,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-SportsRecaps.json"
+      ]
+    },
+    "vIidwJlqwQk": {
+      "title": "Philippines 🇵🇭 v Iran 🇮🇷 | Extended Highlights | FIBA Basketball World Cup 2027 Asian Qualifiers",
+      "channel": "FIBA Basketball",
+      "channelId": "UCtInrnU3QbWqFGsdKT1GZtg",
+      "duration": 726,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-SportsRecaps.json"
+      ]
+    },
+    "Vk8_0QaJr3I": {
+      "title": "KHẮC HƯNG x MIN x ERIK - Ghen | OFFICIAL MUSIC VIDEO",
+      "channel": "MIN OFFICIAL",
+      "channelId": "UCLFOZcEUPlwdc02FHkOpqkA",
+      "duration": 321,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-VPop.json",
+        "videoIds-RapViet.json",
+        "videoIds-NhacTre.json",
+        "videoIds-KaraokeVietNew.json"
       ]
     },
     "vmBtaj3vXlU": {
       "title": "C1 UoE Part 4: Top 10 common grammar structures",
       "channel": "Focus On Cambridge",
       "channelId": "UCm1Y5Pe5bRzW6grH5dURGCw",
-      "duration": 1894,
+      "duration": 1895,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_C1.json"
       ]
@@ -1250,11 +2617,11 @@
       "title": "50 Simple English Conversations for Beginners: Real English Dialogues (A1-A2)",
       "channel": "English Phares Zone",
       "channelId": "UCfRi50pAE4NbGL0vHcISdtQ",
-      "duration": 6214,
+      "duration": 6215,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_A1.json",
         "videoIds-English_A2.json",
@@ -1269,10 +2636,36 @@
       "duration": 459,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-VietnameseHomeCooking.json"
+      ]
+    },
+    "vYEeGGbsp_s": {
+      "title": "Do This Every Morning: 15 Minute Mobility Routine | No Talking",
+      "channel": "Move With Mike (formerly EDR Fitness)",
+      "channelId": "UCuJ9CneBKD2tZjYGk7KrwPg",
+      "duration": 936,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-MobilityStretching.json"
+      ]
+    },
+    "WBcTLeWCkCE": {
+      "title": "How to Use Snap Layouts & Virtual Desktops in Windows 11 | Multitasking Like a Pro ⚡",
+      "channel": "How to Windows",
+      "channelId": "UCYojRGmzjOCwEWRqo5iBgwg",
+      "duration": 49,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-WindowsTips.json"
       ]
     },
     "wnM3gYYh29c": {
@@ -1282,8 +2675,8 @@
       "duration": 40,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_C2.json"
       ]
@@ -1292,24 +2685,24 @@
       "title": "Michigan English Test (MET) Practice Tests Online - Advanced Grammar",
       "channel": "Exam SAM (Exam SAM)",
       "channelId": "UC9Ht-dhITjnjq3gmAdmZVHw",
-      "duration": 1048,
+      "duration": 1049,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_C1.json"
       ]
     },
     "X4aXwGpUDQo": {
-      "title": "Are YOU Smart? Take This A2 & B1 English Grammar Quiz & GET At Least 2/30!",
+      "title": "Are YOU Smart? Take This A2 & B1 English Grammar Quiz & GET At Least 2/30! ",
       "channel": "Edu Lovers ",
       "channelId": "UCl2msJxUWwlBq1sT4dDiOtw",
-      "duration": 570,
+      "duration": 571,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_A2.json",
         "videoIds-English_B1.json"
@@ -1322,8 +2715,8 @@
       "duration": 1775,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_C1.json",
         "videoIds-English_C2.json",
@@ -1338,8 +2731,8 @@
       "duration": 42,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_B2.json",
         "videoIds-English_C2.json"
@@ -1349,11 +2742,11 @@
       "title": "Intermediate English Conversations! | Daily English Podcast for Learners!",
       "channel": "Max & Mia Podcast",
       "channelId": "UCI4OLKKjfpLn1oS9xuVVK6A",
-      "duration": 1362,
+      "duration": 1363,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_A1.json",
         "videoIds-English_A2.json",
@@ -1365,15 +2758,41 @@
         "videoIds-EnglishPodcasts.json"
       ]
     },
+    "XnT_cOq_Ba8": {
+      "title": "Guided Meditation Experience (Hindi): BK Shivani",
+      "channel": "BKShivani",
+      "channelId": "UCQdyCrZpGq4Bbu6V8LPUDWg",
+      "duration": 908,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Meditation.json"
+      ]
+    },
+    "Xp7R6ciWOp4": {
+      "title": "14 Phút Ăn Hết Tất Cả Món Ngon Ở Huế | Khi Khách Du Lịch Ăn Như Dân Bản Địa | Phoan Béo",
+      "channel": "Phoan Béo",
+      "channelId": "UCcuLgj00IN7P-YtNrQV79rg",
+      "duration": 838,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-VietnamStreetFood.json"
+      ]
+    },
     "XpiDbVL1pog": {
       "title": "What happened this month at the European Space Agency? (November 2026)",
       "channel": "European Space Agency, ESA",
       "channelId": "UCIBaDdAbGlFDeS33shmlD0A",
-      "duration": 249,
+      "duration": 250,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-SpaceExploration.json"
       ]
@@ -1382,11 +2801,11 @@
       "title": "50 Simple English Conversations for Beginners: Real English Dialogues (A1-A2)",
       "channel": "Enjoy English Practice",
       "channelId": "UCMiNz1lOAjgs1I4G_C4h5pQ",
-      "duration": 4764,
+      "duration": 4765,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_A1.json",
         "videoIds-English_A2.json",
@@ -1402,38 +2821,236 @@
       "duration": 123,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_C2.json"
+      ]
+    },
+    "XVYaz-D2MYE": {
+      "title": "Explore the Solar System | Nat Geo Kids Solar System Playlist",
+      "channel": "Nat Geo Kids",
+      "channelId": "UCXVCgDuD_QCkI7gTKU7-tpg",
+      "duration": 70,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-KidsSpace.json"
+      ]
+    },
+    "xypzmu5mMPY": {
+      "title": "SƠN TÙNG M-TP | MUỘN RỒI MÀ SAO CÒN | OFFICIAL MUSIC VIDEO",
+      "channel": "Sơn Tùng M-TP Official",
+      "channelId": "UClyA28-01x4z60eWQ2kiNbA",
+      "duration": 289,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-VPop.json",
+        "videoIds-AcousticViet.json",
+        "videoIds-NhacTre.json"
+      ]
+    },
+    "Y29OrOVJUKs": {
+      "title": "Hương Tràm - Em Gái Mưa (Official MV)",
+      "channel": "Hương Tràm Official",
+      "channelId": "UC4xAg5aKueJ7dl2Q5WLP_1g",
+      "duration": 559,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-VPop.json",
+        "videoIds-NhacTre.json"
+      ]
+    },
+    "Y5FEu6fekLA": {
+      "title": "A COLLECTION OF DELICIOUS AND POPULAR BREAKFAST DISHES IN VIETNAM || ENJOY NOW!",
+      "channel": "Vietnam Street Food TV",
+      "channelId": "UCx7h8atYLf4BO7J4Tm2n5aQ",
+      "duration": 12092,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-VietnamStreetFood.json"
+      ]
+    },
+    "y8LIbeKQ60U": {
+      "title": "Before Sleep | Beginners Spoken Guided Meditation | Chakra Alignment |How to  Chakra Balance",
+      "channel": "Jason Stephenson - Guided Sleep Meditation ",
+      "channelId": "UCqPYhcdFgrlUXiGmPRAej1w",
+      "duration": 1761,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Meditation.json"
+      ]
+    },
+    "yDOImN60yhQ": {
+      "title": "15 Min. Morning Mobility Routine | Full Body, No Equipment, Follow Along | Start Your Day Right",
+      "channel": "mobility by julia reppel",
+      "channelId": "UCjnHdA1-dtgx4xVA9QjIz7g",
+      "duration": 954,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-MobilityStretching.json"
+      ]
+    },
+    "yKcrhx_72UU": {
+      "title": "Vietnam's Mai Chau Traditional Market – Local Life and Ethnic Food",
+      "channel": "Quang Viet Travel & Explore",
+      "channelId": "UCRUvYg_EwbLhXwE-fZyQG3g",
+      "duration": 1591,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-VietnamStreetFood.json"
       ]
     },
     "yLB1XeenuFc": {
       "title": "IELTS Listening Podcast Ep 43 Practice Test | Luyện nghe tiếng Anh thụ động | Full Test & ASMR #ib8",
       "channel": "IELTS Band 8 - IB8",
       "channelId": "UCwtVnnmAbpCbyHoQrAi69yw",
-      "duration": 1138,
+      "duration": 1139,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-EnglishListening.json",
         "videoIds-EnglishPodcasts.json",
         "videoIds-IELTS.json"
       ]
     },
+    "ymUSrNAq5dE": {
+      "title": "A Traveler's Guide to the Planets Full Episode 🔭 | Mars | Nat Geo Kids",
+      "channel": "Nat Geo Kids",
+      "channelId": "UCXVCgDuD_QCkI7gTKU7-tpg",
+      "duration": 2741,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-KidsSpace.json"
+      ]
+    },
+    "yNM6ZJCoddU": {
+      "title": "How to use FancyZones in Microsoft PowerToys",
+      "channel": "Andy Park",
+      "channelId": "UCbtt6DUIg4t2TlKa77CMhAw",
+      "duration": 637,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-WindowsTips.json"
+      ]
+    },
     "ypi71iYbCm8": {
       "title": "Trinity B2 (ISE II) Vocabulary lesson Environmental words you need English exam SELT UK visa ILR",
       "channel": "Heather B2 (ISE II) English",
       "channelId": "UCBQN2UJM5nOWAlgN0N2hiDg",
-      "duration": 1295,
+      "duration": 1296,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_B2.json"
+      ]
+    },
+    "YRFSTg9IXNc": {
+      "title": "TỪNG YÊU - PHAN DUY ANH  [OFFICIAL MUSIC VIDEO]",
+      "channel": "ACV Entertainment",
+      "channelId": "UC6z0Om94_hM-H_UED2LA0YQ",
+      "duration": 313,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-VPop.json"
+      ]
+    },
+    "YsNsRl9DgjY": {
+      "title": "Hanoi, Vietnam 🇻🇳 | Exploring Local Food – A Vietnamese Street Food Tour",
+      "channel": "ManhLee Travel",
+      "channelId": "UCoQfWW5LRAmQ9nUL7ZemWMg",
+      "duration": 694,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-VietnamStreetFood.json"
+      ]
+    },
+    "yXe0yxzYkjo": {
+      "title": "Why Does the Moon Change?",
+      "channel": "SciShow Kids",
+      "channelId": "UCRFIPG2u1DxKLNuE3y2SjHA",
+      "duration": 229,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-KidsSpace.json"
+      ]
+    },
+    "Z0GlD7XGOh0": {
+      "title": "Hanoi Street Food Adventure 🇻🇳 Bún Chả & Hidden Food Spots!",
+      "channel": "Social Samy Walks",
+      "channelId": "UCa_NRU5E7kHuvoIage4mbhw",
+      "duration": 1694,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-VietnamStreetFood.json"
+      ]
+    },
+    "zlFJRRKukzQ": {
+      "title": "5 Desk Stretches for Office Workers | Relieve Neck, Shoulder & Hip Stiffness",
+      "channel": "RYUASANA",
+      "channelId": "UCFe-S-YW6VwNOwjxX8ltJmw",
+      "duration": 464,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-MobilityStretching.json"
+      ]
+    },
+    "ZQkBmCJG9i8": {
+      "title": "528 Hz Positive Transformation, Emotional & Physical Healing, Anti Anxiety, Rebirth, Healing Music",
+      "channel": "Music for Body and Spirit - Meditation Music",
+      "channelId": "UCfVJ_-zdASq6HR-ocI8yTww",
+      "duration": 11370,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Meditation.json"
       ]
     },
     "zrbg4a7DbKA": {
@@ -1443,8 +3060,8 @@
       "duration": 521,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_A1.json",
         "videoIds-English_A2.json",
@@ -1459,8 +3076,8 @@
       "duration": 497,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-VietnameseHomeCooking.json"
       ]
@@ -1472,8 +3089,8 @@
       "duration": 481,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_B2.json"
       ]
@@ -1482,11 +3099,11 @@
       "title": "Let’s Take a C1 Grammar Test 📋 and critique it [949]",
       "channel": "Luke's English Podcast",
       "channelId": "UC2L7vR43LKuBXXV2AentEMw",
-      "duration": 7537,
+      "duration": 7538,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T07:18:46.753Z",
-      "source": "yt-dlp",
+      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "source": "youtube-api",
       "categories": [
         "videoIds-English_C1.json"
       ]
