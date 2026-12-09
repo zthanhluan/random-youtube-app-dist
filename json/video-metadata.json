@@ -38,7 +38,7 @@
       "checkedAt": "2026-12-07T09:30:04.527Z",
       "source": "youtube-api",
       "categories": [
-        "videoIds-VPop.json"
+        "videoIds-NhacTre.json"
       ]
     },
     "_GpTRkrdmNo": {
@@ -131,8 +131,8 @@
       "checkedAt": "2026-12-07T09:30:04.527Z",
       "source": "youtube-api",
       "categories": [
-        "videoIds-VPop.json",
-        "videoIds-NhacTre.json"
+        "videoIds-NhacTre.json",
+        "videoIds-VietnameseFilmSoundtracks.json"
       ]
     },
     "-Oyv3Qg4a8k": {
@@ -258,6 +258,19 @@
         "videoIds-VietnamStreetFood.json"
       ]
     },
+    "11T1aY2G2bA": {
+      "title": "SỐ 38: LUÔN GIỮ VỆ SINH SẠCH SẼ | DẠY BÉ ỨNG XỬ THÔNG MINH | CHUYỆN KỂ CỦA NHỮNG CHÚ CỪU 2019 | VTV7",
+      "channel": "VTV7 KIDS",
+      "channelId": "UCLxaUpKb2qYs6_uKqvaWv-w",
+      "duration": 592,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:21:09.441Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-KidsDailyHabits.json"
+      ]
+    },
     "1Hqc9Q2ok-k": {
       "title": "If you know these 15 words, you have the B2 Level of English Vocabulary (Upper-intermediate)",
       "channel": "English with Lucy",
@@ -313,6 +326,32 @@
       "source": "youtube-api",
       "categories": [
         "videoIds-Meditation.json"
+      ]
+    },
+    "2-k2ziSu9b8": {
+      "title": "SÓNG GIÓ KARAOKE - JACK x K-ICM  [Official Video]",
+      "channel": "ICM Studio",
+      "channelId": "UCWcaCj00D2Q1iZqKD7G6gTg",
+      "duration": 254,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:01:41.131Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-KaraokeVietNew.json"
+      ]
+    },
+    "2F1kNQngAJk": {
+      "title": "Thế giới kỳ diệu của Bool Bool - Mùa 1 - Số 08 | ỐC SÊN | VTV7",
+      "channel": "VTV7 KIDS",
+      "channelId": "UCLxaUpKb2qYs6_uKqvaWv-w",
+      "duration": 442,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:21:09.441Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-KidsScience.json"
       ]
     },
     "2fpMC5lEx4M": {
@@ -385,8 +424,20 @@
       "checkedAt": "2026-12-07T09:30:04.527Z",
       "source": "youtube-api",
       "categories": [
-        "videoIds-VPop.json",
         "videoIds-NhacTre.json"
+      ]
+    },
+    "2xinzT00_1I": {
+      "title": "KHÔNG KHÍ trông như thế nào? | HỌC CÙNG CON | DẠY CON VỪA HỌC VỪA CHƠI",
+      "channel": "VTV7 KIDS",
+      "channelId": "UCLxaUpKb2qYs6_uKqvaWv-w",
+      "duration": 286,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:21:09.441Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-KidsScience.json"
       ]
     },
     "3-zyaJURgro": {
@@ -412,7 +463,7 @@
       "checkedAt": "2026-12-07T09:30:04.527Z",
       "source": "youtube-api",
       "categories": [
-        "videoIds-VPop.json"
+        "videoIds-NhacTre.json"
       ]
     },
     "32sYGCOYJUM": {
@@ -425,8 +476,7 @@
       "checkedAt": "2026-12-07T09:30:04.527Z",
       "source": "youtube-api",
       "categories": [
-        "videoIds-VPop.json",
-        "videoIds-NhacTre.json"
+        "videoIds-VPop.json"
       ]
     },
     "38LTg41qELY": {
@@ -659,6 +709,19 @@
         "videoIds-English_A2.json"
       ]
     },
+    "6_HZOtsH3C4": {
+      "title": "SỐ 8: LUÔN THU DỌN ĐỒ CHƠI | DẠY BÉ ỨNG XỬ THÔNG MINH | CHUYỆN KỂ CỦA NHỮNG CHÚ CỪU 2018 | VTV7",
+      "channel": "VTV7 KIDS",
+      "channelId": "UCLxaUpKb2qYs6_uKqvaWv-w",
+      "duration": 743,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:21:09.441Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-KidsDailyHabits.json"
+      ]
+    },
     "69o0P7s8GHE": {
       "title": "Sleep Talk Down Guided Meditation: Fall Asleep Faster with Sleep Music & Spoken Word Hypnosis",
       "channel": "Jason Stephenson - Guided Sleep Meditation ",
@@ -670,6 +733,19 @@
       "source": "youtube-api",
       "categories": [
         "videoIds-Meditation.json"
+      ]
+    },
+    "6eNQwLvrtpY": {
+      "title": "Nửa Vầng Trăng Karaoke Nhạc Sống Remix Hay Nhất - Dễ Hát Nhất",
+      "channel": "Organ Minh Công Nhạc Sống Thái Nguyên",
+      "channelId": "UCUP7KNHoC0Shtvlh5fX0I8g",
+      "duration": 308,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:01:41.131Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-KaraokeVietNew.json"
       ]
     },
     "6GnOJqrKcr4": {
@@ -736,8 +812,7 @@
       "checkedAt": "2026-12-07T09:30:04.527Z",
       "source": "youtube-api",
       "categories": [
-        "videoIds-VPop.json",
-        "videoIds-NhacTre.json"
+        "videoIds-VPop.json"
       ]
     },
     "7ddj65i_q3w": {
@@ -956,6 +1031,19 @@
         "videoIds-EnglishListening.json"
       ]
     },
+    "abPmZCZZrFA": {
+      "title": "SƠN TÙNG M-TP | ĐỪNG LÀM TRÁI TIM ANH ĐAU | OFFICIAL MUSIC VIDEO",
+      "channel": "Sơn Tùng M-TP Official",
+      "channelId": "UClyA28-01x4z60eWQ2kiNbA",
+      "duration": 326,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:01:41.131Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-VPop.json"
+      ]
+    },
     "AeBUXo0a8Vo": {
       "title": "25+ B2 Level Vocabulary on (Animals) || English Words Explained with Podcast",
       "channel": "Learn English Lab",
@@ -1025,6 +1113,19 @@
         "videoIds-KidsSpace.json"
       ]
     },
+    "BfLO_rUfrCw": {
+      "title": "SỰ TÍCH BÁNH CHƯNG BÁNH DÀY",
+      "channel": "VTV7 KIDS",
+      "channelId": "UCLxaUpKb2qYs6_uKqvaWv-w",
+      "duration": 282,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:21:09.441Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-FairyTalesVietNam.json"
+      ]
+    },
     "Bhg-Gw953b0": {
       "title": "Jack | Hoa Hải Đường | Official Music Video",
       "channel": "J97",
@@ -1035,10 +1136,7 @@
       "checkedAt": "2026-12-07T09:30:04.527Z",
       "source": "youtube-api",
       "categories": [
-        "videoIds-VPop.json",
-        "videoIds-AcousticViet.json",
-        "videoIds-RapViet.json",
-        "videoIds-NhacTre.json"
+        "videoIds-VPop.json"
       ]
     },
     "bkbm3BmrQ0o": {
@@ -1097,6 +1195,19 @@
         "videoIds-English_B1.json"
       ]
     },
+    "cBClD7jylos": {
+      "title": "EM GÌ ƠI | ICM x JACK | OFFICIAL MUSIC VIDEO",
+      "channel": "ICM Entertainment",
+      "channelId": "UCaqULXPDXdu561DMeWFq5Fw",
+      "duration": 287,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:01:41.131Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-VPop.json"
+      ]
+    },
     "CbTaDOuSePk": {
       "title": "Apollo 11 - The First Moon Walk | Things You Wanna Know | Nat Geo Kids",
       "channel": "Nat Geo Kids",
@@ -1133,7 +1244,7 @@
       "checkedAt": "2026-12-07T09:30:04.527Z",
       "source": "youtube-api",
       "categories": [
-        "videoIds-VPop.json"
+        "videoIds-NhacTre.json"
       ]
     },
     "cz4-UxEirOY": {
@@ -1260,7 +1371,7 @@
       "checkedAt": "2026-12-07T09:30:04.527Z",
       "source": "youtube-api",
       "categories": [
-        "videoIds-VPop.json"
+        "videoIds-NhacTre.json"
       ]
     },
     "Dx5qFachd3A": {
@@ -1304,7 +1415,6 @@
       "checkedAt": "2026-12-07T09:30:04.527Z",
       "source": "youtube-api",
       "categories": [
-        "videoIds-VPop.json",
         "videoIds-NhacTre.json"
       ]
     },
@@ -1391,6 +1501,19 @@
         "videoIds-English_B1.json",
         "videoIds-English_B2.json",
         "videoIds-English_C1.json"
+      ]
+    },
+    "F-AK2UnHbVw": {
+      "title": "SỐ 18: GIÚP BỐ MẸ LÀM VIỆC NHÀ | DẠY BÉ ỨNG XỬ THÔNG MINH | CHUYỆN KỂ CỦA NHỮNG CHÚ CỪU 2018 | VTV7",
+      "channel": "VTV7 KIDS",
+      "channelId": "UCLxaUpKb2qYs6_uKqvaWv-w",
+      "duration": 802,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:21:09.441Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-KidsDailyHabits.json"
       ]
     },
     "F-LKf1jRPqs": {
@@ -1512,6 +1635,20 @@
       "source": "youtube-api",
       "categories": [
         "videoIds-English_B1.json"
+      ]
+    },
+    "FN7ALfpGxiI": {
+      "title": "NƠI NÀY CÓ ANH | OFFICIAL MUSIC VIDEO | SƠN TÙNG M-TP",
+      "channel": "Sơn Tùng M-TP Official",
+      "channelId": "UClyA28-01x4z60eWQ2kiNbA",
+      "duration": 279,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:01:41.131Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Music.json",
+        "videoIds-VPop.json"
       ]
     },
     "FQKB5SYZj6s": {
@@ -1678,6 +1815,19 @@
         "videoIds-EnglishListening.json"
       ]
     },
+    "GeUuMac40p8": {
+      "title": "Thế giới kỳ diệu của Bool Bool - Mùa 1 - Số 09 | BƯỚM NGHỆ SĨ HÓA TRANG | VTV7",
+      "channel": "VTV7 KIDS",
+      "channelId": "UCLxaUpKb2qYs6_uKqvaWv-w",
+      "duration": 503,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:21:09.441Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-KidsScience.json"
+      ]
+    },
     "GgQFO8dL5XQ": {
       "title": "Da LAB - Thanh Xuân (Official Music Video)",
       "channel": "DaLABVEVO",
@@ -1756,6 +1906,19 @@
       "source": "youtube-api",
       "categories": [
         "videoIds-WindowsTips.json"
+      ]
+    },
+    "h7cOOfpdEfk": {
+      "title": "KARIK - BẠN ĐỜI (FT. GDUCKY) | OFFICIAL MUSIC VIDEO",
+      "channel": "KARIK",
+      "channelId": "UCLa90xY6l4sEY1sC3tlwGGA",
+      "duration": 318,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:01:41.131Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-RapViet.json"
       ]
     },
     "h8DHo3ZoPaA": {
@@ -1894,6 +2057,19 @@
         "videoIds-English_A1.json"
       ]
     },
+    "IJheEMB7dJU": {
+      "title": "ĐIỀU TUYỆT VỜI | MỸ TÂM | OFFICIAL MUSIC VIDEO",
+      "channel": "YEAH1 MUSIC",
+      "channelId": "UCI2OiZs5aVcyBUBVsgovzng",
+      "duration": 227,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:01:41.131Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-NhacTre.json"
+      ]
+    },
     "inpok4MKVLM": {
       "title": "5-Minute Meditation You Can Do Anywhere | Goodful",
       "channel": "Goodful",
@@ -1905,6 +2081,19 @@
       "source": "youtube-api",
       "categories": [
         "videoIds-Meditation.json"
+      ]
+    },
+    "IpniN1Wq68Y": {
+      "title": "24H | OFFICIAL MUSIC VIDEO |  LYLY ft MAGAZINE",
+      "channel": "LyLy Official ",
+      "channelId": "UChsvMNCvMvaL9Pv9w4Nh9CQ",
+      "duration": 259,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:01:41.131Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-RapViet.json"
       ]
     },
     "isqm_gAZ8r0": {
@@ -1946,6 +2135,32 @@
         "videoIds-English_B1.json"
       ]
     },
+    "j__Q13iAxNk": {
+      "title": "PHÍA SAU MỘT CÔ GÁI - Soobin Hoàng Sơn ( OFFICIAL Lyric Video )",
+      "channel": "1989s Entertainment",
+      "channelId": "UCMfrkPs1AWGAGjy1dyps4NA",
+      "duration": 273,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:01:41.131Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-NhacTre.json"
+      ]
+    },
+    "j4zP5saRZqg": {
+      "title": "SÓNG GIÓ | K-ICM x JACK | HƯƠNG LY COVER",
+      "channel": "Nguyễn Hương Ly Official",
+      "channelId": "UC1wpPoxnjKs2oI4yXw7X9Ew",
+      "duration": 276,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:01:41.131Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-AcousticViet.json"
+      ]
+    },
     "J65GxJ2v9Wg": {
       "title": "Indian Background Flute Music: Instrumental Meditation Music | Yoga Music | Spa Music for Relaxation",
       "channel": "Nu Meditation Music",
@@ -1972,6 +2187,19 @@
         "videoIds-English_B2.json"
       ]
     },
+    "j8U06veqxdU": {
+      "title": "SÓNG GIÓ | ICM x JACK | OFFICIAL MUSIC VIDEO",
+      "channel": "ICM Entertainment",
+      "channelId": "UCaqULXPDXdu561DMeWFq5Fw",
+      "duration": 351,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:01:41.131Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-VPop.json"
+      ]
+    },
     "JAhdeizXpaQ": {
       "title": "Hoàng Thuỳ Linh - Để Mị Nói Cho Mà Nghe (Let Mi tell) | Official Music Video",
       "channel": "Hoàng Thùy Linh",
@@ -1982,9 +2210,7 @@
       "checkedAt": "2026-12-07T09:30:04.527Z",
       "source": "youtube-api",
       "categories": [
-        "videoIds-VPop.json",
-        "videoIds-NhacTre.json",
-        "videoIds-KaraokeVietNew.json"
+        "videoIds-VPop.json"
       ]
     },
     "JdUF7OHPkgo": {
@@ -2065,6 +2291,20 @@
       "source": "youtube-api",
       "categories": [
         "videoIds-KidsSpace.json"
+      ]
+    },
+    "jPjQJYKhhk4": {
+      "title": "Phép Màu (Đàn Cá Gỗ OST) - Mounter x MAYDAYs, Minh Tốc | Official MV",
+      "channel": "Mounter",
+      "channelId": "UCmku9gpiNHDm_xKFuRdagFg",
+      "duration": 256,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:01:41.131Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-NhacTre.json",
+        "videoIds-VietnameseFilmSoundtracks.json"
       ]
     },
     "jqISaQo4ltU": {
@@ -2170,6 +2410,21 @@
       "categories": [
         "videoIds-English_A1.json",
         "videoIds-English_A2.json"
+      ]
+    },
+    "knW7-x7Y7RE": {
+      "title": "SƠN TÙNG M-TP | HÃY TRAO CHO ANH ft. Snoop Dogg | Official MV",
+      "channel": "Sơn Tùng M-TP Official",
+      "channelId": "UClyA28-01x4z60eWQ2kiNbA",
+      "duration": 263,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:01:41.131Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Music.json",
+        "videoIds-VPop.json",
+        "videoIds-RapViet.json"
       ]
     },
     "kUrfDe7ALNE": {
@@ -2524,6 +2779,19 @@
         "videoIds-VietnameseHomeCooking.json"
       ]
     },
+    "oIIgoIXLfm4": {
+      "title": "NÀNG TIÊN ỐC | TRUYỆN CỔ DÂN GIAN VIỆT NAM | NGÀY XƯA CỔ TÍCH | VTV7",
+      "channel": "VTV7 KIDS",
+      "channelId": "UCLxaUpKb2qYs6_uKqvaWv-w",
+      "duration": 634,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:21:09.441Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-FairyTalesVietNam.json"
+      ]
+    },
     "ovUtlbbKb_4": {
       "title": "30 Minute Beginner Mobility Workout | Coached Workout | Follow Along",
       "channel": "Move With Mike (formerly EDR Fitness)",
@@ -2634,6 +2902,19 @@
         "videoIds-Meditation.json"
       ]
     },
+    "PWDgskaOwdQ": {
+      "title": "SỐ 25: RỬA TAY SẠCH SẼ | DẠY BÉ ỨNG XỬ THÔNG MINH | CHUYỆN KỂ CỦA NHỮNG CHÚ CỪU 2017 | VTV7",
+      "channel": "VTV7 KIDS",
+      "channelId": "UCLxaUpKb2qYs6_uKqvaWv-w",
+      "duration": 707,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:21:09.441Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-KidsDailyHabits.json"
+      ]
+    },
     "q1Y_iPji5AM": {
       "title": "The Planets | Nat Geo Kids Solar System Playlist",
       "channel": "Nat Geo Kids",
@@ -2670,9 +2951,7 @@
       "checkedAt": "2026-12-07T09:30:04.527Z",
       "source": "youtube-api",
       "categories": [
-        "videoIds-VPop.json",
-        "videoIds-RapViet.json",
-        "videoIds-NhacTre.json"
+        "videoIds-VPop.json"
       ]
     },
     "qitaT_mZwOg": {
@@ -2711,7 +2990,7 @@
       "checkedAt": "2026-12-07T09:30:04.527Z",
       "source": "youtube-api",
       "categories": [
-        "videoIds-VPop.json"
+        "videoIds-NhacTre.json"
       ]
     },
     "qL6A9ID1qJ4": {
@@ -2891,7 +3170,7 @@
       "checkedAt": "2026-12-07T09:30:04.527Z",
       "source": "youtube-api",
       "categories": [
-        "videoIds-VPop.json"
+        "videoIds-NhacTre.json"
       ]
     },
     "SItFPrgEITM": {
@@ -2904,7 +3183,7 @@
       "checkedAt": "2026-12-07T09:30:04.527Z",
       "source": "youtube-api",
       "categories": [
-        "videoIds-VPop.json"
+        "videoIds-NhacTre.json"
       ]
     },
     "SlNCATe0Ahs": {
@@ -2932,6 +3211,19 @@
       "categories": [
         "videoIds-English_B1.json",
         "videoIds-EnglishListening.json"
+      ]
+    },
+    "sxD4giXDX9c": {
+      "title": "CHẲNG THỂ CẢM HÓA - LƯƠNG QUÝ TUẤN ft AN CLOCK | THÁI HỌC (COVER)",
+      "channel": "Nguyễn Thái Học Official",
+      "channelId": "UCCysVdGR-KuHxDvZuA8c6mg",
+      "duration": 299,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:01:41.131Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-NhacTre.json"
       ]
     },
     "t9d53xW7W7Q": {
@@ -3065,7 +3357,6 @@
       "checkedAt": "2026-12-07T09:30:04.527Z",
       "source": "youtube-api",
       "categories": [
-        "videoIds-VPop.json",
         "videoIds-NhacTre.json"
       ]
     },
@@ -3107,6 +3398,19 @@
       "source": "youtube-api",
       "categories": [
         "videoIds-SpaceExploration.json"
+      ]
+    },
+    "UqKVL56IJB8": {
+      "title": "TĂNG PHÚC ft TRƯƠNG THẢO NHI| CHỈ LÀ KHÔNG CÙNG NHAU (Nhạc Hoa Lời Việt) | Mây In The Nest 28.3.2021",
+      "channel": "TĂNG PHÚC OFFICIAL",
+      "channelId": "UCqosN4QGo-pmyWVoaiVAIEA",
+      "duration": 233,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:01:41.131Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-AcousticViet.json"
       ]
     },
     "UqlRX03f1UM": {
@@ -3228,10 +3532,7 @@
       "checkedAt": "2026-12-07T09:30:04.527Z",
       "source": "youtube-api",
       "categories": [
-        "videoIds-VPop.json",
-        "videoIds-RapViet.json",
-        "videoIds-NhacTre.json",
-        "videoIds-KaraokeVietNew.json"
+        "videoIds-VPop.json"
       ]
     },
     "vmBtaj3vXlU": {
@@ -3416,6 +3717,19 @@
         "videoIds-EnglishPodcasts.json"
       ]
     },
+    "XCsKyDOcq6Y": {
+      "title": "SỐ 52: GIỮ GÌN ĐỒ CHƠI | DẠY BÉ ỨNG XỬ THÔNG MINH | CHUYỆN KỂ CỦA NHỮNG CHÚ CỪU 2019 | VTV7",
+      "channel": "VTV7 KIDS",
+      "channelId": "UCLxaUpKb2qYs6_uKqvaWv-w",
+      "duration": 769,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:21:09.441Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-KidsDailyHabits.json"
+      ]
+    },
     "XDSy3-kfQiU": {
       "title": "Test Your English Level | Can You Understand This B2 Text?",
       "channel": "English With Alex - Emma",
@@ -3428,6 +3742,19 @@
       "categories": [
         "videoIds-English_B2.json",
         "videoIds-English_C2.json"
+      ]
+    },
+    "xFKPWS1SSIU": {
+      "title": "TÍCH CHU | TRUYỆN CỔ DÂN GIAN VIỆT NAM | NGÀY XƯA CỔ TÍCH | VTV7",
+      "channel": "VTV7 KIDS",
+      "channelId": "UCLxaUpKb2qYs6_uKqvaWv-w",
+      "duration": 723,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:21:09.441Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-FairyTalesVietNam.json"
       ]
     },
     "XGyeRnscpYA": {
@@ -3556,9 +3883,7 @@
       "checkedAt": "2026-12-07T09:30:04.527Z",
       "source": "youtube-api",
       "categories": [
-        "videoIds-VPop.json",
-        "videoIds-AcousticViet.json",
-        "videoIds-NhacTre.json"
+        "videoIds-VPop.json"
       ]
     },
     "Y29OrOVJUKs": {
@@ -3571,7 +3896,6 @@
       "checkedAt": "2026-12-07T09:30:04.527Z",
       "source": "youtube-api",
       "categories": [
-        "videoIds-VPop.json",
         "videoIds-NhacTre.json"
       ]
     },
@@ -3704,7 +4028,7 @@
       "checkedAt": "2026-12-07T09:30:04.527Z",
       "source": "youtube-api",
       "categories": [
-        "videoIds-VPop.json"
+        "videoIds-NhacTre.json"
       ]
     },
     "YsNsRl9DgjY": {
