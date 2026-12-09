@@ -106,5 +106,20 @@
   "videoIds-EverydayScience.json",
   "videoIds-HowThingsWork.json",
   "videoIds-SpaceExploration.json",
-  "videoIds-NatureDocumentaries.json"
+  "videoIds-NatureDocumentaries.json",
+  "videoIds-IndoorPlantCare.json",
+  "videoIds-BalconyGardening.json",
+  "videoIds-HomeOrganization.json",
+  "videoIds-SketchingBasics.json",
+  "videoIds-WatercolorBasics.json",
+  "videoIds-PhotographyBasics.json",
+  "videoIds-VietnameseCitiesArchive.json",
+  "videoIds-VietnameseEverydayHistory.json",
+  "videoIds-VietnameseMuseumArtifacts.json",
+  "videoIds-VietnameseBookReviews.json",
+  "videoIds-VietnameseLiteratureGuides.json",
+  "videoIds-VietnameseAuthorConversations.json",
+  "videoIds-ChessBasics.json",
+  "videoIds-LogicPuzzlesExplained.json",
+  "videoIds-BoardGameRules.json"
 ]
