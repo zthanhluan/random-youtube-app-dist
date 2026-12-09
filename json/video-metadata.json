@@ -74,10 +74,23 @@
       "duration": 648,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
       "source": "youtube-api",
       "categories": [
         "videoIds-SportsRecaps.json"
+      ]
+    },
+    "-6jkKs8LTnQ": {
+      "title": "Tranh chạm đồng phủ vàng - Làng nghề Đồng Sâm 600 năm tuổi ở Kiến Xương, Thái Bình | VTV4",
+      "channel": "VTV4",
+      "channelId": "UCQ4JPrrur8XOuxNugXmc39g",
+      "duration": 780,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T05:03:24.917Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-VietnamLocalStories.json"
       ]
     },
     "-7RuGXiE410": {
@@ -91,6 +104,19 @@
       "source": "youtube-api",
       "categories": [
         "videoIds-WindowsTips.json"
+      ]
+    },
+    "-hzl0BNucLg": {
+      "title": "What is time? | Science News",
+      "channel": "Science News",
+      "channelId": "UCBX5er6E37_yWB3gCM32p3g",
+      "duration": 120,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
       ]
     },
     "-Jne1SsSA2g": {
@@ -119,6 +145,19 @@
       "source": "youtube-api",
       "categories": [
         "videoIds-VietnamStreetFood.json"
+      ]
+    },
+    "-lvckk7caPE": {
+      "title": "10 Làng Nghề Truyền Thống Độc Đáo Chỉ Có Ở Việt Nam | H.O.C | Hang out with Coca",
+      "channel": "Huỳnh Lê Kim Ngân",
+      "channelId": "UCIaYIcAQOwlUe9sDc5uhiTQ",
+      "duration": 954,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-VietnamLocalStories.json"
       ]
     },
     "-nnWBhKZeg0": {
@@ -176,6 +215,19 @@
         "videoIds-EnglishSpeaking.json"
       ]
     },
+    "-xQrA0RaAvA": {
+      "title": "48 hours in Sapa, Vietnam. ⛰️",
+      "channel": "maeve",
+      "channelId": "UCO2HsAYUjqYGl-57OLuMeOg",
+      "duration": 1211,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
     "-Ylm-iVgTvY": {
       "title": "Vietnam 🇻🇳 |Travel Vlog : What to eat in Hue | Vietnam | Bánh Bèo |Bánh Xèo",
       "channel": "Invie Vlog",
@@ -213,6 +265,19 @@
       "source": "youtube-api",
       "categories": [
         "videoIds-WindowsTips.json"
+      ]
+    },
+    "0e3GPea1Tyg": {
+      "title": "$456,000 Squid Game In Real Life!",
+      "channel": "MrBeast",
+      "channelId": "UCX6OQ3DkcsbYNE6H8uQQuVA",
+      "duration": 1542,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
       ]
     },
     "0G_VatoYxps": {
@@ -326,6 +391,19 @@
       "source": "youtube-api",
       "categories": [
         "videoIds-Meditation.json"
+      ]
+    },
+    "1WUfTjG9yi0": {
+      "title": "Phóng sự: Người giữ lửa mỹ thuật truyền thống  | VTV Times",
+      "channel": "Một Vòng Việt Nam",
+      "channelId": "UCKkL_BGDZHxgBVLsqi2m6gA",
+      "duration": 935,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-VietnamLocalStories.json"
       ]
     },
     "2-k2ziSu9b8": {
@@ -466,6 +544,19 @@
         "videoIds-NhacTre.json"
       ]
     },
+    "31j2c4NqQl8": {
+      "title": "Tiêu điểm: Làng nghề truyền thống chuyển mình trong thời đại số | VTV24",
+      "channel": "VTV24",
+      "channelId": "UCabsTV34JwALXKGMqHpvUiA",
+      "duration": 590,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-VietnamLocalStories.json"
+      ]
+    },
     "32sYGCOYJUM": {
       "title": "CHẠY NGAY ĐI | RUN NOW | SƠN TÙNG M-TP | Official Music Video",
       "channel": "Sơn Tùng M-TP Official",
@@ -492,6 +583,45 @@
         "videoIds-English_C1.json"
       ]
     },
+    "3aM5tbTca8A": {
+      "title": "TRAVEL VLOG // ITALY, AMALFI COAST ( My FIRST solo trip, taking a pasta class,  the best beaches )",
+      "channel": "ABBY",
+      "channelId": "UC5s_UhpgwQF6tkSFWoXt0mA",
+      "duration": 4276,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
+    "3d25b2lT854": {
+      "title": "Highlights: Everton 2-2 Liverpool | DRAMATIC Final Merseyside Derby at Goodison Park",
+      "channel": "Liverpool FC",
+      "channelId": "UC9LQwHZoucFT94I2h6JOcjw",
+      "duration": 122,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-SportsRecaps.json"
+      ]
+    },
+    "3EQLFHRHpag": {
+      "title": "Kiribati and climate change | DW Documentary",
+      "channel": "DW Documentary",
+      "channelId": "UCW39zufHfsuGgpLviKh297Q",
+      "duration": 746,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-MiniDocumentaries.json"
+      ]
+    },
     "3GTUmBXzc3Q": {
       "title": "Step 1 I Key Word Transformation | English Grammar B1 B2 C1 | EvAU Exams",
       "channel": "Learn English",
@@ -504,6 +634,19 @@
       "categories": [
         "videoIds-English_B2.json",
         "videoIds-English_C1.json"
+      ]
+    },
+    "3HmWMX50FFs": {
+      "title": "Top 20 Viral Stars: Where Are They Now?",
+      "channel": "WatchMojo.com",
+      "channelId": "UCaWd5_7JhbQBe4dknZhsHJg",
+      "duration": 1214,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
       ]
     },
     "3o9etQktCpI": {
@@ -530,6 +673,19 @@
       "source": "youtube-api",
       "categories": [
         "videoIds-English_C2.json"
+      ]
+    },
+    "3SsK-cxlj_w": {
+      "title": "25 Greatest Natural Wonders of the World - Travel Video",
+      "channel": "touropia",
+      "channelId": "UCh3Rpsdv1fxefE0ZcKBaNcQ",
+      "duration": 2104,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
       ]
     },
     "3TTlCsH4ypM": {
@@ -572,6 +728,19 @@
         "videoIds-EnglishListening.json",
         "videoIds-EnglishSpeaking.json",
         "videoIds-EnglishPodcasts.json"
+      ]
+    },
+    "4NLAZ9duHBE": {
+      "title": "Nghề dũa truyền thống Đại Phu",
+      "channel": "VTV4",
+      "channelId": "UCQ4JPrrur8XOuxNugXmc39g",
+      "duration": 815,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-VietnamLocalStories.json"
       ]
     },
     "4QXkqyBGF78": {
@@ -640,6 +809,19 @@
         "videoIds-SpaceExploration.json"
       ]
     },
+    "57FgVJ5HiGk": {
+      "title": "4 days in Chiang Mai | thailand vlog",
+      "channel": "Riri Travels",
+      "channelId": "UCoX3kFWtGcSHTbdQF2osxxw",
+      "duration": 1948,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
     "5emzMlnIWBk": {
       "title": "Top 10 B1 German Verbs! 🔥🇩🇪",
       "channel": "examdeutsch",
@@ -666,6 +848,19 @@
         "videoIds-English_A1.json"
       ]
     },
+    "5gYys4GL7S0": {
+      "title": "Race Highlights | 2026 Miami Grand Prix",
+      "channel": "FORMULA 1",
+      "channelId": "UCB_qr75-ydFVKSF9Dmo6izg",
+      "duration": 504,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-SportsRecaps.json"
+      ]
+    },
     "5H3j1dIAdpA": {
       "title": "2 Hours of Daily English Conversations for English Speaking Practice | Real-life English Dialogues",
       "channel": "English Chatify",
@@ -683,6 +878,19 @@
         "videoIds-EnglishPodcasts.json"
       ]
     },
+    "5MWT_doo68k": {
+      "title": "OpenAI’s Sam Altman Talks ChatGPT, AI Agents and Superintelligence — Live at TED2025",
+      "channel": "TED",
+      "channelId": "UCAuUUnT6oDeKwE6v1NGQxug",
+      "duration": 2850,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
     "5qqsMjy8Rx0": {
       "title": "Mission Overview: NASA's Perseverance Mars Rover",
       "channel": "NASA Jet Propulsion Laboratory",
@@ -694,6 +902,19 @@
       "source": "youtube-api",
       "categories": [
         "videoIds-SpaceExploration.json"
+      ]
+    },
+    "5qVZVt5zCY8": {
+      "title": "A dreamy winter train trip in Switzerland 🇨🇭 | 5 days exploring the alps, charming towns, christmas",
+      "channel": "Cindy and Dion",
+      "channelId": "UCfLFtlT9YE--RpqVEqFEc7w",
+      "duration": 3096,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
       ]
     },
     "5yhxD0rDCYk": {
@@ -815,6 +1036,45 @@
         "videoIds-VPop.json"
       ]
     },
+    "6yfWdb-JOA8": {
+      "title": "What is quantum entanglement? | Science News",
+      "channel": "Science News",
+      "channelId": "UCBX5er6E37_yWB3gCM32p3g",
+      "duration": 133,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
+    "71nFbsBlkkY": {
+      "title": "Skip Day - high school friendship and everyday racism in Florida",
+      "channel": "The Guardian",
+      "channelId": "UCHpw8xwDNhU9gdohEcJu4aA",
+      "duration": 1008,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T05:03:24.917Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-MiniDocumentaries.json"
+      ]
+    },
+    "793McC23idc": {
+      "title": "🇯🇵Nhật Bản #2 -Trai Miền Tây lần đầu trượt tuyết ở Hokkaidō/Japan Food Trip",
+      "channel": "Khoai Lang Thang",
+      "channelId": "UCZE88kYvCKUKjM-G0uc8Duw",
+      "duration": 1941,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-CreatorHighlightsVietnam.json"
+      ]
+    },
     "7ddj65i_q3w": {
       "title": "Go From B1 to C2 Fast | 1 Hour English Listening & Speaking Practice for Fluency",
       "channel": "AI Accent Lounge",
@@ -880,6 +1140,32 @@
         "videoIds-EnglishListening.json"
       ]
     },
+    "7Ocm-Bcl0EU": {
+      "title": "#4 LAKERS at #1 THUNDER | FULL GAME 1 HIGHLIGHTS | May 5, 2026",
+      "channel": "NBA",
+      "channelId": "UCWJ2lWNubArHWmf3FIHbfcQ",
+      "duration": 847,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-SportsRecaps.json"
+      ]
+    },
+    "7P_-qBSC6OM": {
+      "title": "Between landmines and fear - Everyday life in war-torn Ukraine | DW Documentary",
+      "channel": "DW Documentary",
+      "channelId": "UCW39zufHfsuGgpLviKh297Q",
+      "duration": 746,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-MiniDocumentaries.json"
+      ]
+    },
     "7XzhtWcepos": {
       "title": "Artemis II: Mission Overview",
       "channel": "NASA",
@@ -891,6 +1177,19 @@
       "source": "youtube-api",
       "categories": [
         "videoIds-SpaceExploration.json"
+      ]
+    },
+    "8efveLZ3E24": {
+      "title": "NEPAL - Why Do These Mountains Make Me Feel so Free?",
+      "channel": "JustKay",
+      "channelId": "UCMLVTwevPDDDtRulCmYFSOg",
+      "duration": 691,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
       ]
     },
     "8fk6PdfrvhI": {
@@ -933,6 +1232,19 @@
         "videoIds-English_B1.json",
         "videoIds-English_B2.json",
         "videoIds-EnglishListening.json"
+      ]
+    },
+    "8RR1Od80IMk": {
+      "title": "Học sinh vùng cao vượt rét đến trường| VTV4",
+      "channel": "VTV4",
+      "channelId": "UCQ4JPrrur8XOuxNugXmc39g",
+      "duration": 163,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-VietnamLocalStories.json"
       ]
     },
     "8Sl8m5-Tutk": {
@@ -991,6 +1303,19 @@
         "videoIds-Meditation.json"
       ]
     },
+    "8Yst1njm9Nk": {
+      "title": "TRAVEL VLOG: Dubai + Abu Dhabi ✈️🎀|| plane rides, shop w/me, aesthetic cafes, sightseeing ੈ✩‧₊˚",
+      "channel": "Yasmina Kandi",
+      "channelId": "UCUHMGd_dDBYTZOWlPPn8ssg",
+      "duration": 1520,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
     "9-joVMPpOsI": {
       "title": "WHY? Fast Q&A Practice | Speak Real English",
       "channel": " English Corner Café",
@@ -1012,10 +1337,101 @@
       "duration": 138,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
       "source": "youtube-api",
       "categories": [
         "videoIds-SportsRecaps.json"
+      ]
+    },
+    "9cm753kp0uo": {
+      "title": "WILD CONNECTION - Award Winning Short Documentary",
+      "channel": "Jack Zakrajsek ",
+      "channelId": "UCqcw-WOGoKc_qAC92j6QKZg",
+      "duration": 868,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-MiniDocumentaries.json"
+      ]
+    },
+    "9Gn4rmQTZek": {
+      "title": "Why does Science News Suck So Much?",
+      "channel": "Sabine Hossenfelder",
+      "channelId": "UC1yNl2E66ZzKApQdRuTQ4tw",
+      "duration": 766,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
+    "9Pn7uGmIU9E": {
+      "title": "How To Edit Gaming Videos For Beginners…",
+      "channel": "MortarMarv",
+      "channelId": "UCCeRbpiu7tBeqk1q-f-1czA",
+      "duration": 520,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
+    "9YtDu0CsN-Y": {
+      "title": "🇻🇳 23 DAYS in VIETNAM! (HUGE Vietnam Travel Vlog)",
+      "channel": "Jordan and Emily",
+      "channelId": "UCZKKFYeL7nHZ5XwXmApqsHw",
+      "duration": 8046,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
+    "A_fsolfKviI": {
+      "title": "Exploring Japan’s Ancient Capital 🇯🇵",
+      "channel": "Passenger Paramvir",
+      "channelId": "UCK2_PiPOB0VEZfbbaHj-z5w",
+      "duration": 2976,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
+    "A_WzVVndUCY": {
+      "title": "A Place Like This (Documentary Short Film)",
+      "channel": "Tall Story Films",
+      "channelId": "UCRwChQySpzKaqMoAlPB7nMg",
+      "duration": 376,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-MiniDocumentaries.json"
+      ]
+    },
+    "A-Y5zvnDxsI": {
+      "title": "Black Sheep - Oscars 2019 Short Documentary Nominee",
+      "channel": "The Guardian",
+      "channelId": "UCHpw8xwDNhU9gdohEcJu4aA",
+      "duration": 1603,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T05:03:24.917Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-MiniDocumentaries.json"
       ]
     },
     "AANadu8Z9JY": {
@@ -1073,6 +1489,20 @@
         "videoIds-EnglishPodcasts.json"
       ]
     },
+    "apbSsILLh28": {
+      "title": "What really matters at the end of life | BJ Miller | TED",
+      "channel": "TED",
+      "channelId": "UCAuUUnT6oDeKwE6v1NGQxug",
+      "duration": 1148,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-TEDTalk.json",
+        "videoIds-Trend.json"
+      ]
+    },
     "aS5xqbcT9eY": {
       "title": "🎧 100 Essential English Sentences for Beginners | Slow & Easy English Listening Practice (A1/A2)",
       "channel": "Learn English Easy 360°",
@@ -1085,6 +1515,32 @@
       "categories": [
         "videoIds-English_A1.json",
         "videoIds-English_A2.json"
+      ]
+    },
+    "aU3iTBUh4Ag": {
+      "title": "SWEDEN & DENMARK VLOG~exploring, IKEA museum, & house tours",
+      "channel": "Cozy K",
+      "channelId": "UCaMfX5Gmyll4ceAX_NIAU3g",
+      "duration": 2357,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
+    "aWa_Sd_IBME": {
+      "title": "My Crazy ONE WEEK  TURKEY ROAD TRIP Planned by AI | Istanbul | Cappadocia | Konya",
+      "channel": "WildLens by Abrar",
+      "channelId": "UCf1XIplYiqNv9baGsFHwPPQ",
+      "duration": 1808,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
       ]
     },
     "Ax7xd-W2J-g": {
@@ -1100,6 +1556,19 @@
         "videoIds-English_A2.json"
       ]
     },
+    "B1qT38bVsXc": {
+      "title": "Người Mường ở Long Cốc và Người Hmong ở Suối Giàng| Du lịch ẩm thực Việt Nam",
+      "channel": "Khoai Lang Thang",
+      "channelId": "UCZE88kYvCKUKjM-G0uc8Duw",
+      "duration": 3789,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T05:02:26.067Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-CreatorHighlightsVietnam.json"
+      ]
+    },
     "b9x5n_uHxMM": {
       "title": "Where Did the Moon Come From?",
       "channel": "SciShow Kids",
@@ -1111,6 +1580,32 @@
       "source": "youtube-api",
       "categories": [
         "videoIds-KidsSpace.json"
+      ]
+    },
+    "BAoqpNUyUzo": {
+      "title": "GIÁNG SINH TẠI MỸ với một gia đình người Việt trẻ",
+      "channel": "The Present Writer",
+      "channelId": "UCRzBCxZnz7b69_9qTFp4OEA",
+      "duration": 776,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-CreatorHighlightsVietnam.json"
+      ]
+    },
+    "bdgs81Sh26U": {
+      "title": "Dọn những góc mình đã tránh né cả năm 🧧 Nhà Có Tết 2026",
+      "channel": "Giang Ơi",
+      "channelId": "UC-AJnWGWhPt3ReFnvzRZ-Kg",
+      "duration": 2452,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-CreatorHighlightsVietnam.json"
       ]
     },
     "BfLO_rUfrCw": {
@@ -1152,6 +1647,19 @@
         "videoIds-VietnamStreetFood.json"
       ]
     },
+    "BokftiQ9Jkg": {
+      "title": "P1 Ký sự Ladakh: \"Mặt Trăng\" cạnh Himalaya. Du lịch Ấn Độ - BTS Chạy Về Ánh Dương",
+      "channel": "Khoai Lang Thang",
+      "channelId": "UCZE88kYvCKUKjM-G0uc8Duw",
+      "duration": 3345,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T05:02:26.067Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-CreatorHighlightsVietnam.json"
+      ]
+    },
     "bP9gMpl1gyQ": {
       "title": "Relaxing Sleep Music + Insomnia - Stress Relief, Relaxing Music, Deep Sleeping Music",
       "channel": "The Soul of Wind",
@@ -1168,6 +1676,19 @@
         "videoIds-Meditation.json"
       ]
     },
+    "BpxVIwCbBK0": {
+      "title": "Why videos go viral | Kevin Allocca",
+      "channel": "TED",
+      "channelId": "UCAuUUnT6oDeKwE6v1NGQxug",
+      "duration": 441,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
     "bUfmASlmUrY": {
       "title": "15 Minute FULL BODY Mobility Routine FOR SENIORS & BEGINNERS (Follow Along)",
       "channel": "Breathe & Flow With June Ellis",
@@ -1179,6 +1700,19 @@
       "source": "youtube-api",
       "categories": [
         "videoIds-MobilityStretching.json"
+      ]
+    },
+    "buv_q3h1cy4": {
+      "title": "Bền bỉ làng nghề bánh tráng trăm năm | VTV24",
+      "channel": "VTV24",
+      "channelId": "UCabsTV34JwALXKGMqHpvUiA",
+      "duration": 123,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T05:03:24.917Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-VietnamLocalStories.json"
       ]
     },
     "Bw9IaIuUWDM": {
@@ -1193,6 +1727,58 @@
       "categories": [
         "videoIds-English_A2.json",
         "videoIds-English_B1.json"
+      ]
+    },
+    "bx0glWbuP20": {
+      "title": "The Himalayas Are Upside Down",
+      "channel": "SciShow",
+      "channelId": "UCZYTClx2T1of7BRZ86-8fow",
+      "duration": 377,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T05:03:24.917Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
+    "bXaPOjfEKro": {
+      "title": "my first time in denmark 🚲 a week in copenhagen, solo travel, lots of shopping, biking & cafes",
+      "channel": "Breanna Quan",
+      "channelId": "UCz9F9eEkt2KcLXZt--M6vjA",
+      "duration": 1347,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
+    "bZO5r7Ld6qk": {
+      "title": "96 hours in Tokyo🗼🍵 LOTS of matcha, vintage shopping, sightseeing, good eats, 4 day itinerary ❀",
+      "channel": "Becky Mae",
+      "channelId": "UCxoPc7P_ubvnSXjJdskPWmA",
+      "duration": 1220,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
+    "c4ziVOyzkeU": {
+      "title": "SEVILLA FC 6 - 1 MÁLAGA CF | RESUMEN LALIGA EA SPORTS",
+      "channel": "LALIGA EA SPORTS",
+      "channelId": "UCTv-XvfzLX3i4IGWAm4sbmA",
+      "duration": 195,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T05:02:26.067Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-SportsRecaps.json"
       ]
     },
     "cBClD7jylos": {
@@ -1221,6 +1807,32 @@
         "videoIds-KidsSpace.json"
       ]
     },
+    "cMPYotLh9t8": {
+      "title": "How to Sound Design YouTube Videos in 2026 (Basic to Advanced)",
+      "channel": "CreaView",
+      "channelId": "UCFXwxT0qm63flKCw9ADeFqw",
+      "duration": 793,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
+    "conL_T8GNOs": {
+      "title": "Sweden VLOG (My FIRST SOLO travel!): Exploring Stockholm, Cafés, Old Town, Running, & Cinnamon Rolls",
+      "channel": "Taylor Bell",
+      "channelId": "UCP0f9FXZ4g-MxAqSUreHpCw",
+      "duration": 2061,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
     "COO2S7lPBzA": {
       "title": "10 Minute Total Body Stretch! [Daily Flexibility Routine for Beginners]",
       "channel": "Tone and Tighten",
@@ -1234,6 +1846,19 @@
         "videoIds-MobilityStretching.json"
       ]
     },
+    "CT7Fp2Zv5fY": {
+      "title": "My Worst tech decisions as a Linux user (and in general): hardware & software !",
+      "channel": "The Linux Experiment",
+      "channelId": "UC5UAwBUum7CPN5buc-_N1Fw",
+      "duration": 1441,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
     "cUmpJ2zwfVU": {
       "title": "SUÝT NỮA THÌ | OFFICIAL OST | CHUYẾN ĐI CỦA THANH XUÂN | ANDIEZ x BITI'S HUNTER | LYRIC VIDEO",
       "channel": "Andiez Official",
@@ -1245,6 +1870,19 @@
       "source": "youtube-api",
       "categories": [
         "videoIds-NhacTre.json"
+      ]
+    },
+    "Cx7Q4_lmK60": {
+      "title": "Du lịch Miền Tây P9. Trà Vinh. Bến Tre. Tiền Giang. Gò Công. Sài Gòn ",
+      "channel": "NGUYÊN TV",
+      "channelId": "UC9Z6JyQl6n26xIUOyrg1cbQ",
+      "duration": 3773,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T05:03:24.917Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
       ]
     },
     "cz4-UxEirOY": {
@@ -1276,6 +1914,45 @@
       "categories": [
         "videoIds-English_B1.json",
         "videoIds-English_C2.json"
+      ]
+    },
+    "CzQUvwoARto": {
+      "title": "my first time in france 🥖 a few days in paris, french food, eiffel tower, biking & lots of shopping",
+      "channel": "Breanna Quan",
+      "channelId": "UCz9F9eEkt2KcLXZt--M6vjA",
+      "duration": 865,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
+    "d1hWvGRT720": {
+      "title": "The Simplicity of Happiness, a documentary short film by Erwin Darmali",
+      "channel": "Erwin Darmali",
+      "channelId": "UC8eGFm1w7ksKf53INnFyUYg",
+      "duration": 602,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-MiniDocumentaries.json"
+      ]
+    },
+    "d3LDTqkJd6M": {
+      "title": "Science News: 3D Image of Nuclear Reactor From Muons, Germany Brings Back Direct Current & more",
+      "channel": "Sabine Hossenfelder",
+      "channelId": "UC1yNl2E66ZzKApQdRuTQ4tw",
+      "duration": 1034,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
       ]
     },
     "D6_qpaSxAQc": {
@@ -1314,6 +1991,19 @@
         "videoIds-VietnameseHomeCooking.json"
       ]
     },
+    "de1jEYRpM0g": {
+      "title": "Phòng làm việc mới của mình",
+      "channel": "Giang Ơi",
+      "channelId": "UC-AJnWGWhPt3ReFnvzRZ-Kg",
+      "duration": 1535,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-CreatorHighlightsVietnam.json"
+      ]
+    },
     "DFj3IgwBoZ8": {
       "title": "B2 First (FCE) Listening Practice Test 2024 - Part 1 #b2firstlisteningtests #learningenglish #fce",
       "channel": "English Exams",
@@ -1341,6 +2031,32 @@
         "videoIds-English_B2.json"
       ]
     },
+    "dH2RFQy8uL4": {
+      "title": "girls trip to shanghai travel vlog | zhujiajiao ancient town, sightseeing, shanghai cafes, 3 days",
+      "channel": "where is kat",
+      "channelId": "UC8BKXNuJyImzwiTN_g9VwUA",
+      "duration": 1181,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
+    "DiS2yWHZHmM": {
+      "title": "Why the Dutch don't say sorry – BBC REEL",
+      "channel": "BBC Global",
+      "channelId": "UCfYW5GXBXueSO5p9bxD45qg",
+      "duration": 353,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T05:03:24.917Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-MiniDocumentaries.json"
+      ]
+    },
     "dKnzD-JIxWM": {
       "title": "IELTS natija #ielts  #shorts",
       "channel": "Teacher Azimjon",
@@ -1359,6 +2075,32 @@
         "videoIds-English_C2.json",
         "videoIds-EnglishListening.json",
         "videoIds-IELTS.json"
+      ]
+    },
+    "DOY2OM8QP-E": {
+      "title": "Kinh nghiệm vui chơi từ A-Z tại khu du lịch hồ Đồng Chương, Ninh Bình | VTV4",
+      "channel": "VTV4",
+      "channelId": "UCQ4JPrrur8XOuxNugXmc39g",
+      "duration": 326,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
+    "DpDCk8EEPu8": {
+      "title": "Xu hướng việc làm thời công nghệ số | VTV24",
+      "channel": "VTV24",
+      "channelId": "UCabsTV34JwALXKGMqHpvUiA",
+      "duration": 454,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
       ]
     },
     "DWYwmTdXpqw": {
@@ -1446,6 +2188,45 @@
         "videoIds-English_A2.json"
       ]
     },
+    "ejAderbUHNM": {
+      "title": "Visiting Heaven on Earth | NEW ZEALAND",
+      "channel": "Brett Conti",
+      "channelId": "UCi4s3kO1-xxCDaw8yX56umw",
+      "duration": 1562,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
+    "EKtlHHujlEM": {
+      "title": "Không ngờ Ninh Bình có nơi đẹp như thế này - Thung Ui",
+      "channel": "Hải Đăng TV",
+      "channelId": "UChhROsDhbBJG5ZY1IbKtPUg",
+      "duration": 2014,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T05:03:24.917Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
+    "ELUzQGx0dQk": {
+      "title": "Sức hấp dẫn của du lịch Việt Nam | VTV4",
+      "channel": "VTV4",
+      "channelId": "UCQ4JPrrur8XOuxNugXmc39g",
+      "duration": 272,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
     "EU_IZ5HKsIk": {
       "title": "50 Simple English Conversations (1 Hour) | Easy English for beginners (A1-A2)",
       "channel": "English Chat",
@@ -1473,6 +2254,19 @@
       "source": "youtube-api",
       "categories": [
         "videoIds-VPop.json"
+      ]
+    },
+    "evW2ZJNVm_A": {
+      "title": "HAWAII VLOG 🌺✨ girls spring break trip! beach days, sunset cruise, shopping, tanning, etc!",
+      "channel": "Kenna Marie",
+      "channelId": "UC6Vqh6feP8SyvguJFVk6adA",
+      "duration": 1975,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
       ]
     },
     "eWLVBP3VrO4": {
@@ -1523,7 +2317,7 @@
       "duration": 180,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
       "source": "youtube-api",
       "categories": [
         "videoIds-SportsRecaps.json"
@@ -1624,6 +2418,19 @@
         "videoIds-WindowsTips.json"
       ]
     },
+    "Fkz57a72a_U": {
+      "title": "Bữa ăn mì tôm chan mèn mén của học trò vùng cao | VTV24",
+      "channel": "VTV24",
+      "channelId": "UCabsTV34JwALXKGMqHpvUiA",
+      "duration": 227,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-VietnamLocalStories.json"
+      ]
+    },
     "flKhpegOWyc": {
       "title": "If you know these 15 words, you have the B1 level of English Vocabulary (Intermediate)",
       "channel": "English with Lucy",
@@ -1673,7 +2480,7 @@
       "duration": 284,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
       "source": "youtube-api",
       "categories": [
         "videoIds-SportsRecaps.json"
@@ -1718,6 +2525,19 @@
         "videoIds-English_A1.json",
         "videoIds-English_A2.json",
         "videoIds-EnglishSpeaking.json"
+      ]
+    },
+    "FY3KdoXNd2U": {
+      "title": "2 days in Osaka, Japan | 48 Hours of Eating, Shopping, Cafes & City Views | Japan Travel VLOG",
+      "channel": "Sol Life",
+      "channelId": "UC14-B_3C30cxZGuFJR0I-Ug",
+      "duration": 1881,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
       ]
     },
     "FyTnJa23DNM": {
@@ -1841,6 +2661,45 @@
         "videoIds-VPop.json"
       ]
     },
+    "gGZWWIUvMxA": {
+      "title": "how I edit my youtube videos in 2026 (color grade, graphics, & more)",
+      "channel": "linh truong",
+      "channelId": "UCDivkE8Ckgk14fu1XChEp7w",
+      "duration": 1447,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
+    "giP1iIbSVh0": {
+      "title": "The Ridiculous Engineering Of YouTube Videos",
+      "channel": "Enrico Tartarotti",
+      "channelId": "UCuQT7Vc3OjjZuGkqehNxb6w",
+      "duration": 898,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
+    "gitZRP9eMy4": {
+      "title": "Predicted spread of humans around the world | Science News",
+      "channel": "Science News",
+      "channelId": "UCBX5er6E37_yWB3gCM32p3g",
+      "duration": 63,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
     "gm5jJSbF2ps": {
       "title": "Slow Listening & Shadowing for Beginners (A1- A2) | Motivation to Learn English | English Podcast",
       "channel": "English stories",
@@ -1862,10 +2721,36 @@
       "duration": 120,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
       "source": "youtube-api",
       "categories": [
         "videoIds-SportsRecaps.json"
+      ]
+    },
+    "GsPy1guOctw": {
+      "title": "Young, British and Somali at Cambridge University",
+      "channel": "The Guardian",
+      "channelId": "UCHpw8xwDNhU9gdohEcJu4aA",
+      "duration": 1084,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T05:03:24.917Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-MiniDocumentaries.json"
+      ]
+    },
+    "gx_4ltO1P5s": {
+      "title": "The Most Winningest Trees in the World",
+      "channel": "Be Smart",
+      "channelId": "UCH4BNI0-FOK2dMXoFtViWHw",
+      "duration": 1286,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T05:03:24.917Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
       ]
     },
     "GxJeDToxbMU": {
@@ -1881,6 +2766,32 @@
         "videoIds-WindowsTips.json"
       ]
     },
+    "gYVEQWkpIMA": {
+      "title": "Race Highlights | 2026 Abu Dhabi Grand Prix",
+      "channel": "FORMULA 1",
+      "channelId": "UCB_qr75-ydFVKSF9Dmo6izg",
+      "duration": 492,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T05:02:26.067Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-SportsRecaps.json"
+      ]
+    },
+    "GZ-DYLpwYaU": {
+      "title": "REAL BETIS 3 - 0 REAL SOCIEDAD I RESUMEN LALIGA EA SPORTS",
+      "channel": "LALIGA EA SPORTS",
+      "channelId": "UCTv-XvfzLX3i4IGWAm4sbmA",
+      "duration": 192,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-SportsRecaps.json"
+      ]
+    },
     "H-8cjbcJYuM": {
       "title": "Simple English Conversation Practice | Listening and Speaking for Beginners (A1–A2)",
       "channel": "Proactive English Practice",
@@ -1893,6 +2804,19 @@
       "categories": [
         "videoIds-English_A1.json",
         "videoIds-English_A2.json"
+      ]
+    },
+    "H5oraPWAvag": {
+      "title": "(New Science News Feb 2026) Fusion Dark Matter, String Theory in Biology, and Rapid Evolution",
+      "channel": "The Origins Podcast",
+      "channelId": "UCdXsq_0BeYE5OHnrKuFGhHA",
+      "duration": 3506,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
       ]
     },
     "h73rjQmh6tM": {
@@ -1934,6 +2858,32 @@
         "videoIds-English_A1.json",
         "videoIds-English_A2.json",
         "videoIds-EnglishPodcasts.json"
+      ]
+    },
+    "HBFMysfLlJU": {
+      "title": "Most Watched of 2021 - Key & Peele",
+      "channel": "Key & Peele",
+      "channelId": "UCdN4aXTrHAtfgbVG9HjBmxQ",
+      "duration": 3564,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
+    "HCvqJBW5an8": {
+      "title": "Alone in New York🗽: What I Eat + Coffee Hopping, Exploring, Shopping | Cozy Vlog | NYC VLOG | Ep. 1",
+      "channel": "Yousra",
+      "channelId": "UCIML7Ua2CNvJilchFEiaB8w",
+      "duration": 1389,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
       ]
     },
     "HErBHFK4jEk": {
@@ -1988,6 +2938,45 @@
         "videoIds-VietnameseHomeCooking.json"
       ]
     },
+    "hpuMgtOYvVA": {
+      "title": "NGHỀ ĐÚC ĐỒNG LÀNG TRÀ ĐÔNG, THANH HÓA| VTV4",
+      "channel": "VTV4",
+      "channelId": "UCQ4JPrrur8XOuxNugXmc39g",
+      "duration": 748,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-VietnamLocalStories.json"
+      ]
+    },
+    "htLo6HDJv9M": {
+      "title": "Finally some POSITIVE tech news!",
+      "channel": "The Friday Checkout",
+      "channelId": "UCRG_N2uO405WO4P3Ruef9NA",
+      "duration": 642,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
+    "hv9drUc0BGg": {
+      "title": "Gìn giữ phong vị Tết cổ truyền trong xã hội hiện đại | VTV24",
+      "channel": "VTV24",
+      "channelId": "UCabsTV34JwALXKGMqHpvUiA",
+      "duration": 797,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T05:03:24.917Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-VietnamLocalStories.json"
+      ]
+    },
     "HXEGX3HvWoI": {
       "title": "Full B2 Listening Test | British English",
       "channel": "ENGLISH WITH ARMIN",
@@ -2031,6 +3020,45 @@
         "videoIds-English_C1.json"
       ]
     },
+    "i72rQaXJ91k": {
+      "title": "I made 100+ gaming videos. This is what I learned...",
+      "channel": "finzar",
+      "channelId": "UClbf3kWcT1KGn-WnKPwq7vQ",
+      "duration": 577,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
+    "iDEn0qnjN9o": {
+      "title": "Everyday life in Kenya's capital Nairobi | DW Documentary",
+      "channel": "DW Documentary",
+      "channelId": "UCW39zufHfsuGgpLviKh297Q",
+      "duration": 1705,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-MiniDocumentaries.json"
+      ]
+    },
+    "iDyoAryWgxo": {
+      "title": "Cuộc sống ở biên giới Việt Nam - Campuchia",
+      "channel": "VTV4",
+      "channelId": "UCQ4JPrrur8XOuxNugXmc39g",
+      "duration": 1259,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T05:03:24.917Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-VietnamLocalStories.json"
+      ]
+    },
     "IfRqrrBbT-Y": {
       "title": "Artemis II Moon Mission Complete!",
       "channel": "NASA",
@@ -2044,6 +3072,19 @@
         "videoIds-SpaceExploration.json"
       ]
     },
+    "IHNKnPgbBGM": {
+      "title": "🇮🇳Ấn Độ: Cả ngàn người xếp hàng mỗi ngày chỉ để ăn những món này |Du lịch ẩm thực Ấn Độ #7",
+      "channel": "Khoai Lang Thang",
+      "channelId": "UCZE88kYvCKUKjM-G0uc8Duw",
+      "duration": 2444,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-CreatorHighlightsVietnam.json"
+      ]
+    },
     "IiVw587yFQI": {
       "title": "English Conversation Practice | Learn English with Easy Dialogue | English Podcast | Level A1",
       "channel": "Mr. English Channel",
@@ -2055,6 +3096,19 @@
       "source": "youtube-api",
       "categories": [
         "videoIds-English_A1.json"
+      ]
+    },
+    "ij1OCs04vQQ": {
+      "title": "Everything You Know About Volcanoes Is Wrong",
+      "channel": "SciShow",
+      "channelId": "UCZYTClx2T1of7BRZ86-8fow",
+      "duration": 714,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T05:03:24.917Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
       ]
     },
     "IJheEMB7dJU": {
@@ -2122,6 +3176,45 @@
         "videoIds-VietnameseHomeCooking.json"
       ]
     },
+    "iWF2hDxnvcA": {
+      "title": "Cô đơn - Xu hướng toàn cầu | VTV24",
+      "channel": "VTV24",
+      "channelId": "UCabsTV34JwALXKGMqHpvUiA",
+      "duration": 556,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
+    "IwxyqR1S7ro": {
+      "title": "Đọc sách tiếng Anh không nản: Phương pháp đọc hiệu quả & dễ áp dụng",
+      "channel": "The Present Writer",
+      "channelId": "UCRzBCxZnz7b69_9qTFp4OEA",
+      "duration": 966,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T05:02:26.067Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-CreatorHighlightsVietnam.json"
+      ]
+    },
+    "iXGtx-hroKE": {
+      "title": "Working online and traveling the world - digital nomads | DW Documentary",
+      "channel": "DW Documentary",
+      "channelId": "UCW39zufHfsuGgpLviKh297Q",
+      "duration": 1556,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-MiniDocumentaries.json"
+      ]
+    },
     "IyZsyOizjg4": {
       "title": "Learn German B1 in 25 Minutes Step by Step (Complete Crash Course)",
       "channel": "Max Yoko",
@@ -2185,6 +3278,19 @@
       "source": "youtube-api",
       "categories": [
         "videoIds-English_B2.json"
+      ]
+    },
+    "J7uBf1gD6JY": {
+      "title": "Colette: The French resistance fighter confronting fascism - Oscars 2021 Short Documentary Winner",
+      "channel": "The Guardian",
+      "channelId": "UCHpw8xwDNhU9gdohEcJu4aA",
+      "duration": 1491,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T05:03:24.917Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-MiniDocumentaries.json"
       ]
     },
     "j8U06veqxdU": {
@@ -2280,6 +3386,19 @@
         "videoIds-KidsSpace.json"
       ]
     },
+    "jkEooT7FcZA": {
+      "title": "Switzerland in 8 days 🐮 Exploring Leukerbad, Mürren, Geneva, Zürich & Engelberg",
+      "channel": "Ry Velasco",
+      "channelId": "UCYCcIV0fYbg_tduACSWD_tQ",
+      "duration": 2095,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
     "joq-IUFNkrw": {
       "title": "Explore the Solar System: The Rocky Planets",
       "channel": "SciShow Kids",
@@ -2359,6 +3478,32 @@
         "videoIds-Meditation.json"
       ]
     },
+    "k0poVtBhIsQ": {
+      "title": "The 3D printing revolution | DW Documentary",
+      "channel": "DW Documentary",
+      "channelId": "UCW39zufHfsuGgpLviKh297Q",
+      "duration": 1556,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T05:03:24.917Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-MiniDocumentaries.json"
+      ]
+    },
+    "k69-ivYwEfE": {
+      "title": "11 Tech We Saw at CES 2026 (Media Days)",
+      "channel": "Cybernews",
+      "channelId": "UCCsREoj8rSRkEvxWqxr74rQ",
+      "duration": 783,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
     "K6dqHEoj-AU": {
       "title": "Let's Make the Solar System | Arts and Crafts! | SciShow Kids!",
       "channel": "SciShow Kids",
@@ -2427,6 +3572,19 @@
         "videoIds-RapViet.json"
       ]
     },
+    "KSi68b1tNnM": {
+      "title": "Ứng dụng Internet vạn vật trong logistic - Tin Tức VTV24",
+      "channel": "VTV24",
+      "channelId": "UCabsTV34JwALXKGMqHpvUiA",
+      "duration": 255,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
     "kUrfDe7ALNE": {
       "title": "50 Simple English Conversations (1 Hour) | Easy English for beginners (A1-A2)",
       "channel": "English Chat",
@@ -2455,6 +3613,19 @@
       "source": "youtube-api",
       "categories": [
         "videoIds-MobilityStretching.json"
+      ]
+    },
+    "L0dswYhh8cI": {
+      "title": "5 Bài Học Quan Trọng Nhất Sau Một Năm Đầy Biến Chuyển",
+      "channel": "The Present Writer",
+      "channelId": "UCRzBCxZnz7b69_9qTFp4OEA",
+      "duration": 1509,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-CreatorHighlightsVietnam.json"
       ]
     },
     "l117R-nnDrM": {
@@ -2532,10 +3703,102 @@
       "duration": 731,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
       "source": "youtube-api",
       "categories": [
         "videoIds-SportsRecaps.json"
+      ]
+    },
+    "LHew7MqP4UM": {
+      "title": "How To Read Science News",
+      "channel": "Be Smart",
+      "channelId": "UCH4BNI0-FOK2dMXoFtViWHw",
+      "duration": 451,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
+    "ljMQCsaPukE": {
+      "title": "Aiden's story of life as a young carer | Documentary",
+      "channel": "The Guardian",
+      "channelId": "UCHpw8xwDNhU9gdohEcJu4aA",
+      "duration": 891,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T05:03:24.917Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-MiniDocumentaries.json"
+      ]
+    },
+    "lL_d84cN1UY": {
+      "title": "Race Highlights | 2026 Australian Grand Prix",
+      "channel": "FORMULA 1",
+      "channelId": "UCB_qr75-ydFVKSF9Dmo6izg",
+      "duration": 491,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-SportsRecaps.json"
+      ]
+    },
+    "LNHBMFCzznE": {
+      "title": "After watching this, your brain will not be the same | Lara Boyd | TEDxVancouver",
+      "channel": "TEDx Talks",
+      "channelId": "UCsT0YIqwnpJCM-mx7-gSA4Q",
+      "duration": 864,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-TEDTalk.json",
+        "videoIds-Trend.json"
+      ]
+    },
+    "LRkKy7pQTJQ": {
+      "title": "VƯỢT GIÁ RÉT, HỌC SINH VÙNG CAO TÌM CON CHỮ | VTV24",
+      "channel": "VTV24",
+      "channelId": "UCabsTV34JwALXKGMqHpvUiA",
+      "duration": 208,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-VietnamLocalStories.json"
+      ]
+    },
+    "LRQBzLq279c": {
+      "title": "SOLO TRAVEL to BARCELONA Vlog | La Sagrada, Getting Braids, Shopping, tapas & more ( +Travel Guide)",
+      "channel": "Princess Uche",
+      "channelId": "UC57LNCViDEbGum65rIS7pbg",
+      "duration": 4069,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
+    "lS63wwK1Yfk": {
+      "title": "Nón lá làng Chuông",
+      "channel": "VTV4",
+      "channelId": "UCQ4JPrrur8XOuxNugXmc39g",
+      "duration": 823,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-VietnamLocalStories.json"
       ]
     },
     "LtOxyg61UMg": {
@@ -2549,6 +3812,19 @@
       "source": "youtube-api",
       "categories": [
         "videoIds-English_B1.json"
+      ]
+    },
+    "LVBpCuHiAdk": {
+      "title": "Thật - Giả, Kiểm chứng: Mạo danh VTV, dựng phóng sự giả để kêu gọi nạp tiền | VTV24",
+      "channel": "VTV24",
+      "channelId": "UCabsTV34JwALXKGMqHpvUiA",
+      "duration": 280,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
       ]
     },
     "Lw9jMYpvA2E": {
@@ -2577,6 +3853,32 @@
         "videoIds-VietnameseHomeCooking.json"
       ]
     },
+    "lX04RYggbCI": {
+      "title": "TAKING MY AMERICAN BROTHERS TO MANAM FOR A HUGE FILIPINO FEAST!",
+      "channel": "Kuya Kurt",
+      "channelId": "UCk4AuO2LJcoLgrjOth2qyzw",
+      "duration": 1287,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
+    "M_AieOPaQuw": {
+      "title": "10 công nghệ định hình thế giới năm 2026 | VTV24",
+      "channel": "VTV24",
+      "channelId": "UCabsTV34JwALXKGMqHpvUiA",
+      "duration": 697,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
     "m7_bXW78Mr0": {
       "title": "How to Use Snap Layouts in Windows 11",
       "channel": "Vince Cooper (PinPointVince)",
@@ -2588,6 +3890,19 @@
       "source": "youtube-api",
       "categories": [
         "videoIds-WindowsTips.json"
+      ]
+    },
+    "MedC_v-dEbY": {
+      "title": "5 Scary Science Headlines You Don't Need To Worry About",
+      "channel": "SciShow",
+      "channelId": "UCZYTClx2T1of7BRZ86-8fow",
+      "duration": 862,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
       ]
     },
     "mExaHbA2RWo": {
@@ -2602,6 +3917,32 @@
       "categories": [
         "videoIds-English_B1.json",
         "videoIds-English_C2.json"
+      ]
+    },
+    "Mk7XhetRcN0": {
+      "title": "The Present | Full Award-Winning Documentary",
+      "channel": "Cascada Expediciones",
+      "channelId": "UCPtA5OiGYBQhHAdsiQv8Aqw",
+      "duration": 1076,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-MiniDocumentaries.json"
+      ]
+    },
+    "Mmx37mcelng": {
+      "title": "FEU vs NU | FULL GAME HIGHLIGHTS | UAAP SEASON 88 MEN’S VOLLEYBALL FINALS GAME 1 | MAY 6, 2026",
+      "channel": "One Sports",
+      "channelId": "UCXDG9ue-emCN8Ad3h7lERqQ",
+      "duration": 899,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-SportsRecaps.json"
       ]
     },
     "mo0-uqoaUwc": {
@@ -2653,6 +3994,32 @@
         "videoIds-EnglishSpeaking.json"
       ]
     },
+    "Mtc413WusxA": {
+      "title": "Renaturing a river - Can the lech be brought back to life? | DW Documentary",
+      "channel": "DW Documentary",
+      "channelId": "UCW39zufHfsuGgpLviKh297Q",
+      "duration": 1621,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-MiniDocumentaries.json"
+      ]
+    },
+    "n_PxJ2PyecI": {
+      "title": "Day Trip to Mt. Fuji Area from Tokyo | Winter Train Trip | JAPAN TRAVEL VLOG",
+      "channel": "Unique Japan Travel",
+      "channelId": "UCbrFaFMIn_3EAXmDFLtta5w",
+      "duration": 1123,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
     "N-08rvNwYvM": {
       "title": "30 Important Phrasal Verbs you must to know (A2–B1 Level) | Slow English",
       "channel": "English Phrases Hub",
@@ -2665,6 +4032,19 @@
       "categories": [
         "videoIds-English_A2.json",
         "videoIds-English_B1.json"
+      ]
+    },
+    "N50wwv2_H7k": {
+      "title": "Tò he Xuân La - Nét văn hóa tự trăm năm",
+      "channel": "VTV4",
+      "channelId": "UCQ4JPrrur8XOuxNugXmc39g",
+      "duration": 875,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-VietnamLocalStories.json"
       ]
     },
     "ncZ1jczlv14": {
@@ -2701,10 +4081,23 @@
       "duration": 419,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
       "source": "youtube-api",
       "categories": [
         "videoIds-SportsRecaps.json"
+      ]
+    },
+    "NKWzo19IkUQ": {
+      "title": "TIÊU ĐIỂM : Nông nghiệp chính xác | VTV24",
+      "channel": "VTV24",
+      "channelId": "UCabsTV34JwALXKGMqHpvUiA",
+      "duration": 702,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
       ]
     },
     "nnYdc4jt4Ik": {
@@ -2720,6 +4113,32 @@
         "videoIds-English_C2.json"
       ]
     },
+    "NsRj-9Y4fZ8": {
+      "title": "Jewelry and precious gems with a clear conscience | DW Documentary",
+      "channel": "DW Documentary",
+      "channelId": "UCW39zufHfsuGgpLviKh297Q",
+      "duration": 1706,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-MiniDocumentaries.json"
+      ]
+    },
+    "NVfLPprmIac": {
+      "title": "Nghề bật bông, dệt vải của người La Chí",
+      "channel": "VTV4",
+      "channelId": "UCQ4JPrrur8XOuxNugXmc39g",
+      "duration": 711,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-VietnamLocalStories.json"
+      ]
+    },
     "NVLnn9qtpHw": {
       "title": "🇻🇳 Canh Chua Cá – Vietnamese Sour Fish Soup (No Pineapple Version) 🍲 ဗီယက်နမ်ရိုးရာငါးဟင်းချို",
       "channel": "Shine Cooking Show",
@@ -2731,6 +4150,19 @@
       "source": "youtube-api",
       "categories": [
         "videoIds-VietnameseHomeCooking.json"
+      ]
+    },
+    "nzuKaVPS-us": {
+      "title": "@katseyeworld reveals never-before-seen pre-debut content & more | Watch History",
+      "channel": "YouTube",
+      "channelId": "UCBR8-60-B28hp2BmDPdntcQ",
+      "duration": 607,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
       ]
     },
     "O3kZ1rbCacg": {
@@ -2859,6 +4291,32 @@
         "videoIds-EnglishListening.json"
       ]
     },
+    "paoo24l0dnk": {
+      "title": "Quy Trình 7 Bước Xuất Bản Nghiên Cứu Khoa Học Quốc Tế",
+      "channel": "The Present Writer",
+      "channelId": "UCRzBCxZnz7b69_9qTFp4OEA",
+      "duration": 2050,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T05:02:26.067Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-CreatorHighlightsVietnam.json"
+      ]
+    },
+    "PB86pd_VRgc": {
+      "title": "Can You Hear Me Now | Documentary Short Film | MYM",
+      "channel": "MYM: Million Youth Media",
+      "channelId": "UCxDlMk050xZJLRIIH3Ms4Fg",
+      "duration": 348,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-MiniDocumentaries.json"
+      ]
+    },
     "pisxQ89TmEw": {
       "title": "Thịt Kho Trứng Đậm Đà, Mềm Ngon | Bữa Cơm Nhà Bình Yên 🌿 Bếp của An",
       "channel": "Bếp của An",
@@ -2889,6 +4347,58 @@
         "videoIds-EnglishPodcasts.json"
       ]
     },
+    "pmfWI9WdyIM": {
+      "title": "50 triệu/ngày ở Vịnh Hạ Long có gì đặc biệt? Máy bay, du thuyền riêng,...",
+      "channel": "Khoai Lang Thang",
+      "channelId": "UCZE88kYvCKUKjM-G0uc8Duw",
+      "duration": 2277,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-CreatorHighlightsVietnam.json"
+      ]
+    },
+    "pngC-TH8M0U": {
+      "title": "Why AI Is Brilliant and Stupid",
+      "channel": "Matthew Berman",
+      "channelId": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "duration": 2091,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
+    "ppfusm6vat0": {
+      "title": "10 Days in VIETNAM: Hanoi, Ha Long Bay, Hoi An, Ho Chi Minh, Hue | Full Travel Vlog & Guide",
+      "channel": "Suitcase Monkey",
+      "channelId": "UCmHn9fGfK0NmI9fMzuaYnjA",
+      "duration": 1533,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
+    "pRMA3IbVR6c": {
+      "title": "First Experiment to Confirm Process that Might Have Created Universe | Science News",
+      "channel": "Sabine Hossenfelder",
+      "channelId": "UC1yNl2E66ZzKApQdRuTQ4tw",
+      "duration": 447,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
     "PThQT1eMEog": {
       "title": "Reiki Music: emotional & physical healing music, Healing reiki music, healing meditation music 33011",
       "channel": "Nu Meditation Music",
@@ -2900,6 +4410,19 @@
       "source": "youtube-api",
       "categories": [
         "videoIds-Meditation.json"
+      ]
+    },
+    "pUBbIjDrr8g": {
+      "title": "My Solo Trip to Switzerland 🇨🇭 one week in the swiss alps travel vlog ⛰️",
+      "channel": "Jessica Vu",
+      "channelId": "UCBe3AJEV4vXAH5xs7eVyTTA",
+      "duration": 2089,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
       ]
     },
     "PWDgskaOwdQ": {
@@ -2941,6 +4464,19 @@
         "videoIds-KidsSpace.json"
       ]
     },
+    "qAOr9w_dWlU": {
+      "title": "3 Days Solo Trip in Edinburgh, Scotland 🏴󠁧󠁢󠁳󠁣󠁴󠁿🪄- vlog PART 1",
+      "channel": "sara rancani",
+      "channelId": "UC2y7BLMJGb2JLYCtW1nSItA",
+      "duration": 1025,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
     "qGRU3sRbaYw": {
       "title": "Chúng Ta Không Thuộc Về Nhau | Official Music Video | Sơn Tùng M-TP",
       "channel": "Sơn Tùng M-TP Official",
@@ -2952,6 +4488,19 @@
       "source": "youtube-api",
       "categories": [
         "videoIds-VPop.json"
+      ]
+    },
+    "qHXfNlyMaeM": {
+      "title": "4 Days Solo Trip to GUANGZHOU 🇨🇳 China Travel Vlog 2025 ✈️ Part 1",
+      "channel": "Yul Daze",
+      "channelId": "UC2ntfisw_x6se2mkshKB7PA",
+      "duration": 1429,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
       ]
     },
     "qitaT_mZwOg": {
@@ -3005,6 +4554,97 @@
       "categories": [
         "videoIds-English_B2.json",
         "videoIds-EnglishListening.json"
+      ]
+    },
+    "QpBcAu7eFnU": {
+      "title": "The new medical innovations that could change everything - The Engineers, BBC World Service",
+      "channel": "BBC World Service",
+      "channelId": "UCQXHTFnQYFTqN0MqmNh9EIA",
+      "duration": 1555,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
+    "qr57Gm67jQY": {
+      "title": "The Most Misunderstood Idea in Flight",
+      "channel": "Be Smart",
+      "channelId": "UCH4BNI0-FOK2dMXoFtViWHw",
+      "duration": 1095,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T05:03:24.917Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
+    "qSBDEgBCgeE": {
+      "title": "Nghề làm ngư cụ ở Đồng Tháp| VTV4",
+      "channel": "VTV4",
+      "channelId": "UCQ4JPrrur8XOuxNugXmc39g",
+      "duration": 751,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-VietnamLocalStories.json"
+      ]
+    },
+    "QxaZorP2dpg": {
+      "title": "CELTICS at HAWKS | EMIRATES NBA CUP 🏆  | FULL GAME HIGHLIGHTS | December 8, 2026",
+      "channel": "NBA",
+      "channelId": "UCWJ2lWNubArHWmf3FIHbfcQ",
+      "duration": 1066,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T05:02:26.067Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-SportsRecaps.json"
+      ]
+    },
+    "QYA7Jy8Z0lA": {
+      "title": "How to Make Travel Videos for Beginners",
+      "channel": "Pascal Basel",
+      "channelId": "UC_HVSwoYSkAa5L6fK62CP0g",
+      "duration": 852,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
+    "qZuxop5xj_E": {
+      "title": "Ta sống để theo đuổi điều gì? | Giang Ơi Radio",
+      "channel": "Giang Ơi",
+      "channelId": "UC-AJnWGWhPt3ReFnvzRZ-Kg",
+      "duration": 1288,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-CreatorHighlightsVietnam.json"
+      ]
+    },
+    "R-6gnoD1Ork": {
+      "title": "London Travel Vlog｜falling in love with London｜places to visit and eat｜bakery & cafe hopping｜",
+      "channel": "meyou",
+      "channelId": "UCXjLbV-ghjAU_Vmff1IdhUw",
+      "duration": 2240,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
       ]
     },
     "R0Y_uv14ySM": {
@@ -3094,6 +4734,32 @@
         "videoIds-SpaceExploration.json"
       ]
     },
+    "RKL-XYdf9iM": {
+      "title": "🇹🇭Ngày đầu ở Nakhon Phanom |Ký sự du lịch ẩm thực Thái Lan #10",
+      "channel": "Khoai Lang Thang",
+      "channelId": "UCZE88kYvCKUKjM-G0uc8Duw",
+      "duration": 1710,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-CreatorHighlightsVietnam.json"
+      ]
+    },
+    "RsJRCZz9qfM": {
+      "title": "Không cần kỷ luật thép: Thói quen nhỏ giúp giỏi tiếng Anh (chuẩn khoa học)!",
+      "channel": "The Present Writer",
+      "channelId": "UCRzBCxZnz7b69_9qTFp4OEA",
+      "duration": 1148,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-CreatorHighlightsVietnam.json"
+      ]
+    },
     "rSpw6TLjUPM": {
       "title": "How to Rename Files and Folders within File Explorer in Windows 11: A Windows 11 Training Tutorial",
       "channel": "TeachUComp",
@@ -3114,7 +4780,7 @@
       "duration": 909,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
       "source": "youtube-api",
       "categories": [
         "videoIds-SportsRecaps.json"
@@ -3144,6 +4810,19 @@
       "source": "youtube-api",
       "categories": [
         "videoIds-KidsSpace.json"
+      ]
+    },
+    "SfCwdf-ku1A": {
+      "title": "Flamingos use some crazy physics to find prey | Science News",
+      "channel": "Science News",
+      "channelId": "UCBX5er6E37_yWB3gCM32p3g",
+      "duration": 90,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
       ]
     },
     "Sg-ucNFd_0s": {
@@ -3199,6 +4878,19 @@
         "videoIds-VietnameseHomeCooking.json"
       ]
     },
+    "SOSCB1LOpqc": {
+      "title": "Gìn giữ nghề may áo dài tại phố cổ Hà Nội | VTV4",
+      "channel": "VTV4",
+      "channelId": "UCQ4JPrrur8XOuxNugXmc39g",
+      "duration": 868,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T05:03:24.917Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-VietnamLocalStories.json"
+      ]
+    },
     "SWGKI3MNUv8": {
       "title": "B1 Listening Test - Part 7 | English Listening Test",
       "channel": "English Learning Hub",
@@ -3226,6 +4918,58 @@
         "videoIds-NhacTre.json"
       ]
     },
+    "sY6BGVE-PBE": {
+      "title": "The Real Bali Most People Miss | 4K Travel Documentary",
+      "channel": "Eureka Travel Explorer",
+      "channelId": "UCg327hfa0fw865I3pjRfKsA",
+      "duration": 2369,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
+    "t1qyeZzZft0": {
+      "title": "my first time in italy 🍋 a week in amalfi coast & sorrento, girls trip, beaches & lots of food",
+      "channel": "Breanna Quan",
+      "channelId": "UCz9F9eEkt2KcLXZt--M6vjA",
+      "duration": 1361,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
+    "T7M3PpjBZzw": {
+      "title": "How I Get Over 100,000,000 Views Per Video",
+      "channel": "MrBeast 2",
+      "channelId": "UC4-79UOlP48-QNGgCko5p2g",
+      "duration": 489,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
+    "T7Vk4sjuj5Q": {
+      "title": "HIGHLIGHTS! Man City 2-1 Arsenal | Haaland fires City to a crucial victory | Premier League",
+      "channel": "Man City",
+      "channelId": "UCkzCjdRMrW2vXLx8mvPVLdQ",
+      "duration": 138,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-SportsRecaps.json"
+      ]
+    },
     "t9d53xW7W7Q": {
       "title": "B1 English Listening Practice | My Favorite Hobby| Improve Your English Skills",
       "channel": "Talk Easy English",
@@ -3241,6 +4985,19 @@
         "videoIds-EnglishListening.json",
         "videoIds-EnglishSpeaking.json",
         "videoIds-EnglishPodcasts.json"
+      ]
+    },
+    "teyW8vWhoKk": {
+      "title": "14 Days in the Worlds WEIRDEST City (TOKYO)",
+      "channel": "Lost LeBlanc",
+      "channelId": "UCt_NLJ4McJlCyYM-dSPRo7Q",
+      "duration": 2323,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
       ]
     },
     "tFrNl2ujKls": {
@@ -3267,6 +5024,32 @@
       "source": "youtube-api",
       "categories": [
         "videoIds-MobilityStretching.json"
+      ]
+    },
+    "ThFcNv5SEYI": {
+      "title": "Is this heaven on earth? | Ultimate Switzerland Guide (part 1) | Lucerne, Pilatus, Hidden gem",
+      "channel": "Aakanksha Monga",
+      "channelId": "UCDRA2X1Tp2idmQZ4-EASDEA",
+      "duration": 1909,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
+    "TmtNq5pELvk": {
+      "title": "What Is Semantic Routing? Smarter Model Selection for AI Agents",
+      "channel": "IBM Technology",
+      "channelId": "UCKWaEZ-_VweaEx1j62do_vQ",
+      "duration": 444,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T05:03:24.917Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
       ]
     },
     "TN2w9kdSZwE": {
@@ -3308,6 +5091,58 @@
         "videoIds-English_B2.json"
       ]
     },
+    "tqjRb7JmKNk": {
+      "title": "Ghé chợ trời Thái ăn hải sản và khám phá đặc sản tỉnh Phetchaburi |Du lịch ẩm thực Thái Lan",
+      "channel": "Khoai Lang Thang",
+      "channelId": "UCZE88kYvCKUKjM-G0uc8Duw",
+      "duration": 3286,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T05:02:26.067Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-CreatorHighlightsVietnam.json"
+      ]
+    },
+    "trfS5KAuh-g": {
+      "title": "Những người làm mới đèn lồng Hội An | VTV4",
+      "channel": "VTV4",
+      "channelId": "UCQ4JPrrur8XOuxNugXmc39g",
+      "duration": 170,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T05:03:24.917Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-VietnamLocalStories.json"
+      ]
+    },
+    "tt1aBegBRDA": {
+      "title": "Dấu ấn Việt Nam: Âm dương – Ngũ hành trong ẩm thực Việt| VTV4",
+      "channel": "VTV4",
+      "channelId": "UCQ4JPrrur8XOuxNugXmc39g",
+      "duration": 512,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
+    "tu3rdwHVk0M": {
+      "title": "solo traveling in Tokyo vlog 🗼",
+      "channel": "Elliot Choy",
+      "channelId": "UCaQocIkdhh8TIi56LvLoViA",
+      "duration": 955,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
     "Ty5xEZlKbyY": {
       "title": "Cambridge B2 First Key Word Transformation 2! - B2 First Use of English #Shorts",
       "channel": "SMASH English - Cambridge English Exam Preparation",
@@ -3319,6 +5154,32 @@
       "source": "youtube-api",
       "categories": [
         "videoIds-English_B2.json"
+      ]
+    },
+    "u_jmq112KqA": {
+      "title": "Nhìn từ Nhật Bản, khi A.I ngày càng phát triển, con người sẽ làm việc gì? | VTV24",
+      "channel": "VTV24",
+      "channelId": "UCabsTV34JwALXKGMqHpvUiA",
+      "duration": 424,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T05:02:26.067Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
+    "u-XuvT9OBOQ": {
+      "title": "6 days in Hanoi, Vietnam | Local food, Coffee shops, Day trip to Ninh Binh | Travel VLOG",
+      "channel": "Sol Life",
+      "channelId": "UC14-B_3C30cxZGuFJR0I-Ug",
+      "duration": 3042,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
       ]
     },
     "U6Ay9v7gK9w": {
@@ -3341,10 +5202,23 @@
       "duration": 608,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
       "source": "youtube-api",
       "categories": [
         "videoIds-SportsRecaps.json"
+      ]
+    },
+    "uC4OtpL13Kc": {
+      "title": "Máy tính lượng tử có gì mà siêu máy tính cũng phải \"hít khói'? | VTV24",
+      "channel": "VTV24",
+      "channelId": "UCabsTV34JwALXKGMqHpvUiA",
+      "duration": 322,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
       ]
     },
     "UCXao7aTDQM": {
@@ -3387,6 +5261,19 @@
         "videoIds-SpaceExploration.json"
       ]
     },
+    "uI_HcHayUpE": {
+      "title": "TRAILER CUỐI CÙNG của AVENGERS: DOOMSDAY có gì?",
+      "channel": "Phê Phim",
+      "channelId": "UCAJ9i1NhhlnosAGu7QcBEtw",
+      "duration": 1326,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T05:02:26.067Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
     "uN_WvzhM1oY": {
       "title": "Science Overview – NASA Perseverance Mars Rover",
       "channel": "NASA Jet Propulsion Laboratory",
@@ -3424,6 +5311,19 @@
       "source": "youtube-api",
       "categories": [
         "videoIds-English_C2.json"
+      ]
+    },
+    "UWM8WvtjiYU": {
+      "title": "F2 Feature Race Highlights | 2026 Abu Dhabi Grand Prix",
+      "channel": "FORMULA 1",
+      "channelId": "UCB_qr75-ydFVKSF9Dmo6izg",
+      "duration": 496,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T05:02:26.067Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-SportsRecaps.json"
       ]
     },
     "UXHhXy8UUAs": {
@@ -3468,6 +5368,32 @@
         "videoIds-WindowsTips.json"
       ]
     },
+    "uYaMscH6mws": {
+      "title": "Bỏ phố về quê để trở thành những nhà sáng tạo số với hàng triệu lượt xem  | VTV24",
+      "channel": "VTV24",
+      "channelId": "UCabsTV34JwALXKGMqHpvUiA",
+      "duration": 465,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T05:03:24.917Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-VietnamLocalStories.json"
+      ]
+    },
+    "uYFtWVv5F3E": {
+      "title": "Italy Travel Vlog: exploring Florence, Tuscany and Venice (2022)",
+      "channel": "Morgan Venn",
+      "channelId": "UCz8y1ABvo6PI1EB8mgyI8cg",
+      "duration": 1372,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
     "V5vNa2SFK9I": {
       "title": "Hanoi Street Food Tour: 9 Must-Try Vietnamese Dishes",
       "channel": "Food Vietnamese",
@@ -3496,6 +5422,19 @@
         "videoIds-MorningEnergy.json"
       ]
     },
+    "VHCazanbSWc": {
+      "title": "Làng nghề Bát Tràng tỏa sáng | VTV4",
+      "channel": "VTV4",
+      "channelId": "UCQ4JPrrur8XOuxNugXmc39g",
+      "duration": 961,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-VietnamLocalStories.json"
+      ]
+    },
     "vHxJdlSnALs": {
       "title": "Records broken in the pool! | RECAP | Day 2 | Swimming | Glasgow 2026",
       "channel": "Commonwealth Games | Glasgow 2026",
@@ -3503,10 +5442,23 @@
       "duration": 1251,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
       "source": "youtube-api",
       "categories": [
         "videoIds-SportsRecaps.json"
+      ]
+    },
+    "vHzcam2fIM8": {
+      "title": "5 Quyết định thay đổi cuộc đời mình",
+      "channel": "The Present Writer",
+      "channelId": "UCRzBCxZnz7b69_9qTFp4OEA",
+      "duration": 1030,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-CreatorHighlightsVietnam.json"
       ]
     },
     "vIidwJlqwQk": {
@@ -3516,10 +5468,23 @@
       "duration": 726,
       "embeddable": true,
       "availability": "available",
-      "checkedAt": "2026-12-07T09:30:04.527Z",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
       "source": "youtube-api",
       "categories": [
         "videoIds-SportsRecaps.json"
+      ]
+    },
+    "VizbegUXoSE": {
+      "title": "Những \"luật ngầm\" công sở không ai dạy trước khi đi làm",
+      "channel": "The Present Writer",
+      "channelId": "UCRzBCxZnz7b69_9qTFp4OEA",
+      "duration": 1509,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T05:02:26.067Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-CreatorHighlightsVietnam.json"
       ]
     },
     "Vk8_0QaJr3I": {
@@ -3564,6 +5529,19 @@
         "videoIds-EnglishSpeaking.json"
       ]
     },
+    "vNR9QjmhH00": {
+      "title": "Entering the World's Largest City (Chongqing, China)",
+      "channel": "Drew Binsky",
+      "channelId": "UC0Ize0RLIbGdH5x4wI45G-A",
+      "duration": 1439,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
     "vO81lQvYodI": {
       "title": "Canh Chua Cá - Vietnamese Sweet & Sour Fish Soup | Helen's Recipes",
       "channel": "Helen's Recipes (Vietnamese Food)",
@@ -3590,6 +5568,19 @@
         "videoIds-English_B1.json",
         "videoIds-English_B2.json",
         "videoIds-English_C1.json"
+      ]
+    },
+    "vt3vQftBfIs": {
+      "title": "NGHỀ DỆT THỔ CẨM TRUYỀN THỐNG CỦA NGƯỜI ÊĐÊ | VTV4",
+      "channel": "VTV4",
+      "channelId": "UCQ4JPrrur8XOuxNugXmc39g",
+      "duration": 882,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-VietnamLocalStories.json"
       ]
     },
     "vYEeGGbsp_s": {
@@ -3619,6 +5610,32 @@
         "videoIds-English_B1.json"
       ]
     },
+    "w41SH3lcqw0": {
+      "title": "#7 76ERS at #3 KNICKS | FULL GAME 2 HIGHLIGHTS | May 6, 2026",
+      "channel": "NBA",
+      "channelId": "UCWJ2lWNubArHWmf3FIHbfcQ",
+      "duration": 906,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-SportsRecaps.json"
+      ]
+    },
+    "W42R0WexG8Y": {
+      "title": "Travel Vlog: 48hrs in Doha",
+      "channel": "Kealeboga Legote",
+      "channelId": "UCi8FBqvYPRfPR1DPGe7rqpw",
+      "duration": 1508,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
     "w7q_bxUZyP8": {
       "title": "Daily Routine in English – A1 Beginners | Improve Listening & Speaking with Shadowing",
       "channel": "Talk Easy English",
@@ -3635,6 +5652,19 @@
         "videoIds-EnglishPodcasts.json"
       ]
     },
+    "Wa77_h6WNIA": {
+      "title": "HÀ GIANG - CỰC BẮC VIỆT NAM: CỘT CỜ LŨNG CÚ, LÔ LÔ CHẢI, DINH VUA MÈO, CAO NGUYÊN ĐÁ | MIMI OFFICIAL",
+      "channel": "MiMi Official",
+      "channelId": "UCzAQZ4XG_cDxtz6zg7XbnBw",
+      "duration": 3289,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T05:03:24.917Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
     "WBcTLeWCkCE": {
       "title": "How to Use Snap Layouts & Virtual Desktops in Windows 11 | Multitasking Like a Pro ⚡",
       "channel": "How to Windows",
@@ -3646,6 +5676,32 @@
       "source": "youtube-api",
       "categories": [
         "videoIds-WindowsTips.json"
+      ]
+    },
+    "WCk0SdHNdJk": {
+      "title": "Đọc tâm tư của một đứa bạn đểu làm mình phát điên | Review sách Đội Lốt Da Vàng",
+      "channel": "Giang Ơi",
+      "channelId": "UC-AJnWGWhPt3ReFnvzRZ-Kg",
+      "duration": 1130,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T05:02:26.067Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-CreatorHighlightsVietnam.json"
+      ]
+    },
+    "wkVmSdzPLoQ": {
+      "title": "Greece Travel Vlog || affordable travel! cliff jumping, yacht trip",
+      "channel": "Morgan Venn",
+      "channelId": "UCz8y1ABvo6PI1EB8mgyI8cg",
+      "duration": 842,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
       ]
     },
     "wnM3gYYh29c": {
@@ -3717,6 +5773,19 @@
         "videoIds-EnglishPodcasts.json"
       ]
     },
+    "xAomle8gLj0": {
+      "title": "Chợ CHỒM HỔM của người Việt tại Mỹ - Có một ngôi làng Việt tại Louisiana, Mỹ | VTV4",
+      "channel": "VTV4",
+      "channelId": "UCQ4JPrrur8XOuxNugXmc39g",
+      "duration": 593,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
     "XCsKyDOcq6Y": {
       "title": "SỐ 52: GIỮ GÌN ĐỒ CHƠI | DẠY BÉ ỨNG XỬ THÔNG MINH | CHUYỆN KỂ CỦA NHỮNG CHÚ CỪU 2019 | VTV7",
       "channel": "VTV7 KIDS",
@@ -3777,6 +5846,45 @@
         "videoIds-EnglishPodcasts.json"
       ]
     },
+    "xjz2pQ_kqHc": {
+      "title": "CES 2026 Day 1: Crazy New Tech From Samsung and CES Unveiled!",
+      "channel": "MacRumors",
+      "channelId": "UCaFGDBmGK_jw66u3av2Ysjw",
+      "duration": 552,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
+    "xLTCivIB4kU": {
+      "title": "The Most Perfect Country on the Planet | Switzerland",
+      "channel": "Brett Conti",
+      "channelId": "UCi4s3kO1-xxCDaw8yX56umw",
+      "duration": 1132,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
+    "xLWhtrqNrjM": {
+      "title": "HAVERTZ WINS IT IN STOPPAGE TIME | HIGHLIGHTS | Sporting CP vs Arsenal (0-1) | Champions League",
+      "channel": "Arsenal",
+      "channelId": "UCpryVRk_VDudG8SHXgWcG0w",
+      "duration": 120,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-SportsRecaps.json"
+      ]
+    },
     "XnT_cOq_Ba8": {
       "title": "Guided Meditation Experience (Hindi): BK Shivani",
       "channel": "BKShivani",
@@ -3788,6 +5896,19 @@
       "source": "youtube-api",
       "categories": [
         "videoIds-Meditation.json"
+      ]
+    },
+    "xP0SQHXVHjQ": {
+      "title": "India's Most HAUNTED Fort | Reality of Bhangarh | Dhruv Rathee",
+      "channel": "Dhruv Rathee",
+      "channelId": "UC-CSyyi47VX1lD9zyeABW3w",
+      "duration": 1476,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
       ]
     },
     "Xp7R6ciWOp4": {
@@ -3847,6 +5968,19 @@
         "videoIds-EnglishPodcasts.json"
       ]
     },
+    "xtBwopM8g7U": {
+      "title": "Salt in their Veins | Full Award-Winning Documentary",
+      "channel": "Rita Hencke",
+      "channelId": "UCo6qGhcH8Vqnmzg18HptuHQ",
+      "duration": 973,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-MiniDocumentaries.json"
+      ]
+    },
     "XttXlrwcIK4": {
       "title": "Language Skills for Tomorrow’s Leaders • goFLUENT [ENG SUB]",
       "channel": "goFLUENT",
@@ -3858,6 +5992,19 @@
       "source": "youtube-api",
       "categories": [
         "videoIds-English_C2.json"
+      ]
+    },
+    "XvTGXkt6XF4": {
+      "title": "9 năm rồi mới quay lại Bali | Liệu có còn như xưa?",
+      "channel": "Giang Ơi",
+      "channelId": "UC-AJnWGWhPt3ReFnvzRZ-Kg",
+      "duration": 1692,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T05:02:26.067Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-CreatorHighlightsVietnam.json"
       ]
     },
     "XVYaz-D2MYE": {
@@ -3938,6 +6085,19 @@
         "videoIds-MobilityStretching.json"
       ]
     },
+    "yGoRKiuXCkw": {
+      "title": "Welcome to cricket fight club | Science News",
+      "channel": "Science News",
+      "channelId": "UCBX5er6E37_yWB3gCM32p3g",
+      "duration": 65,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
     "yKcrhx_72UU": {
       "title": "Vietnam's Mai Chau Traditional Market – Local Life and Ethnic Food",
       "channel": "Quang Viet Travel & Explore",
@@ -3949,6 +6109,19 @@
       "source": "youtube-api",
       "categories": [
         "videoIds-VietnamStreetFood.json"
+      ]
+    },
+    "yke4fLQUsh4": {
+      "title": "Build An AI Second Brain Knowledge Base (Step-By-Step)",
+      "channel": "Matt Wolfe",
+      "channelId": "UChpleBmo18P08aKCIgti38g",
+      "duration": 2037,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
       ]
     },
     "yLB1XeenuFc": {
@@ -4016,6 +6189,32 @@
       "source": "youtube-api",
       "categories": [
         "videoIds-English_B2.json"
+      ]
+    },
+    "YPLArHedcsM": {
+      "title": "Bên trong nhà máy điện hạt nhân bảo mật bậc nhất nước Nga: Bức xạ thấp hơn cả tự nhiên | VTV24",
+      "channel": "VTV24",
+      "channelId": "UCabsTV34JwALXKGMqHpvUiA",
+      "duration": 397,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T05:02:26.067Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
+    "yqkHcexusDI": {
+      "title": "Living with dwarfism and fighting prejudice | DW Documentary",
+      "channel": "DW Documentary",
+      "channelId": "UCW39zufHfsuGgpLviKh297Q",
+      "duration": 1761,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-MiniDocumentaries.json"
       ]
     },
     "YRFSTg9IXNc": {
@@ -4087,6 +6286,45 @@
         "videoIds-EnglishPodcasts.json"
       ]
     },
+    "zA4_2yOVnXs": {
+      "title": "Một ngày của mẹ bỉm đi làm | Tiếng Anh + Viet Sub",
+      "channel": "Giang Ơi",
+      "channelId": "UC-AJnWGWhPt3ReFnvzRZ-Kg",
+      "duration": 793,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-CreatorHighlightsVietnam.json"
+      ]
+    },
+    "ZDRsHBGi8_8": {
+      "title": "Blue Bears (And 4 Other Animals That Shouldn’t Be That Color)",
+      "channel": "SciShow",
+      "channelId": "UCZYTClx2T1of7BRZ86-8fow",
+      "duration": 879,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T05:03:24.917Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
+    "zgYMBduEY34": {
+      "title": "solo traveling in Singapore vlog | best attractions, local food & more",
+      "channel": "Celine ♡",
+      "channelId": "UC4oB6WtmsDgiJXKu5pCa94A",
+      "duration": 1626,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
     "zlFJRRKukzQ": {
       "title": "5 Desk Stretches for Office Workers | Relieve Neck, Shoulder & Hip Stiffness",
       "channel": "RYUASANA",
@@ -4098,6 +6336,45 @@
       "source": "youtube-api",
       "categories": [
         "videoIds-MobilityStretching.json"
+      ]
+    },
+    "ZNx9sLEZ0e8": {
+      "title": "🇹🇭Rưng rưng giọng Việt nơi đất khách. Du lịch ẩm thực Sakon Nakhon |\"Ăn sập\" Thái Lan #6",
+      "channel": "Khoai Lang Thang",
+      "channelId": "UCZE88kYvCKUKjM-G0uc8Duw",
+      "duration": 2771,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-CreatorHighlightsVietnam.json"
+      ]
+    },
+    "ZoIVe7oYn3c": {
+      "title": "Why Is Our Calendar So Weird?",
+      "channel": "SciShow",
+      "channelId": "UCZYTClx2T1of7BRZ86-8fow",
+      "duration": 684,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T05:03:24.917Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
+    "zpIhFHYFeew": {
+      "title": "Which Country Makes The Best Sandwich?",
+      "channel": "Nick DiGiovanni",
+      "channelId": "UCMyOj6fhvKFMjxUCp3b_3gA",
+      "duration": 2879,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
       ]
     },
     "ZQkBmCJG9i8": {
@@ -4140,6 +6417,32 @@
       "source": "youtube-api",
       "categories": [
         "videoIds-English_A1.json"
+      ]
+    },
+    "zt0JA5rxdfM": {
+      "title": "AI Trends 2026: Quantum, Agentic AI & Smarter Automation",
+      "channel": "IBM Technology",
+      "channelId": "UCKWaEZ-_VweaEx1j62do_vQ",
+      "duration": 699,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
+      ]
+    },
+    "ZuAAL96djuQ": {
+      "title": "Ageing is reversible -- in glass, physicists find | Science News",
+      "channel": "Sabine Hossenfelder",
+      "channelId": "UC1yNl2E66ZzKApQdRuTQ4tw",
+      "duration": 463,
+      "embeddable": true,
+      "availability": "available",
+      "checkedAt": "2026-12-09T04:46:47.950Z",
+      "source": "youtube-api",
+      "categories": [
+        "videoIds-Trend.json"
       ]
     },
     "zvlct2ZXhj8": {
